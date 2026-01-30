@@ -83,7 +83,7 @@ export default function Header() {
     <>
       <header
         className={`
-          fixed top-0 left-0 right-0 z-50 transition-all duration-300 border-b shadow-sm
+          fixed top-0 left-0 right-0 z-100 transition-all duration-300 border-b shadow-sm
           ${isScrolled
             ? 'bg-white backdrop-blur-md shadow-sm py-3 border-gray-200'
             : 'bg-white backdrop-blur-sm py-4 border-transparent'
@@ -124,11 +124,11 @@ export default function Header() {
                 {/* TOP LINK */}
                 <Link
                     to={item.href || '#'}
-                    className={`flex items-center gap-1.5 px-3.5 py-2 text-[15px] font-medium rounded-full transition-all duration-200
+                    className={`flex items-center gap-1.5 px-3.5 py-2 text-[16px] font-bold rounded-full transition-all duration-200
                     ${
                         activeDropdown === item.id
                         ? 'text-[#006FF6] bg-indigo-50/80'
-                        : 'text-slate-600 hover:text-[#006FF6] hover:bg-slate-50'
+                        : 'text-[#424242] hover:text-[#006FF6] hover:bg-slate-50'
                     }
                     `}
                 >
@@ -200,7 +200,7 @@ export default function Header() {
               <div className="h-6 w-px bg-slate-200"></div>
               <Link
                     to="/contact"
-                    className="px-6 py-2.5 bg-slate-900 hover:bg-[#006FF6] text-white text-sm font-medium rounded-full transition-colors shadow-lg shadow-slate-200"
+                    className="px-6 py-2.5 bg-slate-900 hover:bg-[#006FF6] text-white text-sm font-bold rounded-full transition-colors shadow-lg shadow-slate-200"
                 >
                     Contact us
                 </Link>
@@ -208,7 +208,7 @@ export default function Header() {
 
             {/* Mobile Toggle */}
             <button
-              className="lg:hidden p-2 text-slate-600 hover:bg-slate-100 rounded-md transition-colors"
+              className="lg:hidden p-2 text-[#424242] hover:bg-slate-100 rounded-md transition-colors"
               onClick={() => setMobileMenuOpen(true)}
               aria-label="Open menu"
             >
@@ -246,7 +246,7 @@ export default function Header() {
               onClick={() => toggleMobile(item.id)}
               aria-expanded={isExpanded}
               aria-controls={`mobile-sub-${item.id}`}
-              className="flex items-center justify-between w-full py-4 text-left text-slate-700 font-medium"
+              className="flex items-center justify-between w-full py-4 text-left text-slate-700 font-bold"
             >
               <span>{item.label}</span>
               <ChevronDown
@@ -279,7 +279,7 @@ export default function Header() {
                                     href={sub.href}
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    className="block text-md text-slate-600 hover:text-[#006FF6] py-1"
+                                    className="block text-md text-[#424242] hover:text-[#006FF6] py-1"
                                   >
                                     {sub.label}
                                   </a>
@@ -287,7 +287,7 @@ export default function Header() {
                                   <Link
                                     to={sub.href || '/'}
                                     onClick={() => setMobileMenuOpen(false)}
-                                    className="block text-sm text-slate-600 hover:text-[#006FF6] py-1"
+                                    className="block text-sm text-[#424242] hover:text-[#006FF6] py-1"
                                   >
                                     {sub.label}
                                   </Link>
@@ -309,9 +309,9 @@ export default function Header() {
                           href={sub.href}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="block p-3 text-sm text-slate-600 hover:text-[#006FF6] hover:bg-white rounded-md transition-colors"
+                          className="block p-3 text-sm text-[#424242] hover:text-[#006FF6] hover:bg-white rounded-md transition-colors"
                         >
-                          <div className="font-medium">{sub.label}</div>
+                          <div className="font-bold">{sub.label}</div>
                           {/* {sub.description && <div className="text-xs text-slate-400 mt-0.5">{sub.description}</div>} */}
                         </a>
                       ) : (
@@ -319,9 +319,9 @@ export default function Header() {
                           key={i}
                           to={sub.href || '/'}
                           onClick={() => setMobileMenuOpen(false)}
-                          className="block p-3 text-sm text-slate-600 hover:text-[#006FF6] hover:bg-white rounded-md transition-colors"
+                          className="block p-3 text-sm text-[#424242] hover:text-[#006FF6] hover:bg-white rounded-md transition-colors"
                         >
-                          <div className="font-medium">{sub.label}</div>
+                          <div className="font-bold">{sub.label}</div>
                           {/* {sub.description && <div className="text-xs text-slate-400 mt-0.5">{sub.description}</div>} */}
                         </Link>
                       );
@@ -338,7 +338,7 @@ export default function Header() {
               href={item.href}
               target="_blank"
               rel="noopener noreferrer"
-              className="block py-4 text-slate-700 font-medium hover:text-[#006FF6]"
+              className="block py-4 text-slate-700 font-bold hover:text-[#006FF6]"
             >
               {item.label}
             </a>
@@ -346,7 +346,7 @@ export default function Header() {
             <Link
               to={item.href || '/'}
               onClick={() => setMobileMenuOpen(false)}
-              className="block py-4 text-slate-700 font-medium hover:text-[#006FF6]"
+              className="block py-4 text-slate-700 font-bold hover:text-[#006FF6]"
             >
               {item.label}
             </Link>

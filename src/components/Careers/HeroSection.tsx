@@ -50,84 +50,84 @@ const BackgroundDecorations: React.FC = () => {
     <div className="absolute inset-0 pointer-events-none overflow-hidden select-none opacity-25">
       {/* Top Left Area */}
       <div className="absolute top-10 left-[8%] animate-float">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#02A5E6" strokeWidth="1.5">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#006FF6" strokeWidth="1.5">
           <path d="M12 4V20M4 12H20" />
         </svg>
       </div>
       <div className="absolute top-48 left-[12%] animate-float-delayed">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#02A5E6" strokeWidth="1.5">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#006FF6" strokeWidth="1.5">
           <rect x="4" y="4" width="16" height="16" rx="2" />
         </svg>
       </div>
       <div className="absolute top-24 left-[22%] animate-float">
-        <svg width="12" height="12" viewBox="0 0 24 24" fill="#02A5E6">
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="#006FF6">
           <circle cx="12" cy="12" r="10" />
         </svg>
       </div>
       
       {/* Top Center Area */}
       <div className="absolute top-12 left-[48%] animate-float-delayed">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#02A5E6" strokeWidth="1.5">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#006FF6" strokeWidth="1.5">
           <circle cx="12" cy="12" r="8" />
         </svg>
       </div>
       <div className="absolute top-36 left-[35%] animate-float">
-        <svg width="32" height="8" viewBox="0 0 40 10" fill="none" stroke="#02A5E6" strokeWidth="1">
+        <svg width="32" height="8" viewBox="0 0 40 10" fill="none" stroke="#006FF6" strokeWidth="1">
           <path d="M0 5 Q5 0 10 5 T20 5 T30 5 T40 5" />
         </svg>
       </div>
 
       {/* Top Right Area */}
       <div className="absolute top-16 right-[12%] animate-float-delayed">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#02A5E6" strokeWidth="1.5">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#006FF6" strokeWidth="1.5">
           <path d="M4 12L8 8L12 12L16 8L20 12" />
         </svg>
       </div>
       <div className="absolute top-44 right-[8%] animate-float">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#02A5E6" strokeWidth="1.5">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#006FF6" strokeWidth="1.5">
           <path d="M12 4L4 20H20L12 4Z" />
         </svg>
       </div>
       <div className="absolute top-28 right-[25%] animate-float-delayed">
-         <svg width="14" height="14" viewBox="0 0 24 24" fill="#02A5E6">
+         <svg width="14" height="14" viewBox="0 0 24 24" fill="#006FF6">
           <path d="M12 2L15 8L22 9L17 14L18 21L12 18L6 21L7 14L2 9L9 8L12 2Z" />
         </svg>
       </div>
 
       {/* Mid Left Area */}
       <div className="absolute top-[320px] left-[15%] animate-float">
-        <svg width="28" height="14" viewBox="0 0 28 14" fill="none" stroke="#02A5E6" strokeWidth="1.5" className="rotate-12">
+        <svg width="28" height="14" viewBox="0 0 28 14" fill="none" stroke="#006FF6" strokeWidth="1.5" className="rotate-12">
           <path d="M2 12L14 2L26 12" />
         </svg>
       </div>
       <div className="absolute top-[280px] left-[5%] animate-float-delayed">
         <div className="grid grid-cols-3 gap-2">
           {[...Array(9)].map((_, i) => (
-            <div key={i} className="w-1 h-1 bg-[#02A5E6] rounded-full" />
+            <div key={i} className="w-1 h-1 bg-[#006FF6] rounded-full" />
           ))}
         </div>
       </div>
 
       {/* Mid Right Area */}
       <div className="absolute top-[340px] right-[15%] animate-float-delayed">
-         <svg width="24" height="12" viewBox="0 0 28 14" fill="none" stroke="#02A5E6" strokeWidth="1.5" className="-rotate-12">
+         <svg width="24" height="12" viewBox="0 0 28 14" fill="none" stroke="#006FF6" strokeWidth="1.5" className="-rotate-12">
           <path d="M2 12L14 2L26 12" />
         </svg>
       </div>
       <div className="absolute top-[400px] right-[25%] animate-float">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#02A5E6" strokeWidth="2">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#006FF6" strokeWidth="2">
           <path d="M12 2v20M2 12h20" className="rotate-45 origin-center" />
         </svg>
       </div>
 
       {/* Bottom Area */}
       <div className="absolute bottom-10 left-[30%] animate-float">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#02A5E6" strokeWidth="1.5">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#006FF6" strokeWidth="1.5">
           <rect x="4" y="4" width="16" height="16" rx="8" />
         </svg>
       </div>
       <div className="absolute bottom-20 right-[40%] animate-float-delayed">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#02A5E6" strokeWidth="1">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#006FF6" strokeWidth="1">
           <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z" />
         </svg>
       </div>
@@ -200,13 +200,13 @@ const HeroSection: React.FC = () => {
       <div className="relative z-10 max-w-5xl px-6 text-center mb-10">
         {/* Badge */}
         <div className="inline-block mb-6">
-          <span className="bg-[#02A5E6]/10 text-[#02A5E6] px-6 py-2 rounded-full text-xs md:text-sm font-semibold tracking-wider uppercase border border-[#02A5E6]/20">
+          <span className="bg-[#006FF6]/10 text-[#006FF6] px-6 py-2 rounded-full text-xs md:text-sm font-semibold tracking-wider uppercase border border-[#006FF6]/20">
             Careers @ Fipsar
           </span>
         </div>
 
         {/* Main Title */}
-        <h1 className="text-[#02A5E6] font-serif font-bold text-4xl md:text-5xl lg:text-5xl leading-[1.2] mb-6">
+        <h1 className="capitalize text-[#006FF6] font-serif font-bold text-4xl md:text-5xl lg:text-5xl leading-[1.2] mb-6">
           Join a team that's redefining <br className="hidden md:block" />
           the future of life sciences
         </h1>

@@ -1,7 +1,7 @@
 
 import React from 'react';
 
-const BRAND_COLOR = '#02A5E6';
+const BRAND_COLOR = '#006FF6';
 
 interface ModelBoxProps {
   title: string;
@@ -12,7 +12,7 @@ interface ModelBoxProps {
 const ModelBox: React.FC<ModelBoxProps> = ({ title, items, className = '' }) => {
   return (
     <div 
-      className={`group relative p-6 w-full sm:w-[280px] min-h-[260px] flex flex-col dashed-border bg-white/95 backdrop-blur-sm rounded-2xl transition-all duration-500 ease-[cubic-bezier(0.23,1,0.32,1)] hover:bg-[#02A5E6] hover:shadow-[0_20px_40px_-15px_rgba(2,165,230,0.3)] hover:-translate-y-1 cursor-default shrink-0 z-10 overflow-hidden ${className}`}
+      className={`group relative p-6 w-full sm:w-[280px] min-h-[260px] flex flex-col dashed-border bg-white/95 backdrop-blur-sm rounded-2xl transition-all duration-500 ease-[cubic-bezier(0.23,1,0.32,1)] hover:bg-[#006FF6] hover:shadow-[0_20px_40px_-15px_rgba(2,165,230,0.3)] hover:-translate-y-1 cursor-default shrink-0 z-10 overflow-hidden ${className}`}
     >
       {/* Background Tech Pattern */}
       <div className="absolute inset-0 opacity-[0.03] transition-opacity duration-500 group-hover:opacity-[0.07] pointer-events-none">
@@ -28,20 +28,20 @@ const ModelBox: React.FC<ModelBoxProps> = ({ title, items, className = '' }) => 
       </div>
 
       {/* Glassy Title Section */}
-      <div className="relative z-10 mb-6 px-4 py-3 rounded-xl border border-[#02A5E6]/10 bg-[#02A5E6]/5 backdrop-blur-lg transition-all duration-500 group-hover:bg-white/10 group-hover:border-white/30 group-hover:shadow-[0_4px_12px_rgba(0,0,0,0.1)] overflow-hidden">
+      <div className="relative z-10 mb-6 px-4 py-3 rounded-xl border border-[#006FF6]/10 bg-[#006FF6]/5 backdrop-blur-lg transition-all duration-500 group-hover:bg-white/10 group-hover:border-white/30 group-hover:shadow-[0_4px_12px_rgba(0,0,0,0.1)] overflow-hidden">
         {/* Title Watermark */}
         <div className="absolute -right-2 -top-2 opacity-10 group-hover:opacity-20 transition-opacity duration-500 pointer-events-none">
-          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1" className="text-[#02A5E6] group-hover:text-white">
+          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1" className="text-[#006FF6] group-hover:text-white">
             <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" />
           </svg>
         </div>
         
         <div className="flex items-center justify-center gap-2.5 relative z-20">
           <div className="relative flex items-center justify-center shrink-0">
-             <div className="absolute w-4 h-4 rounded-full bg-[#02A5E6]/20 animate-pulse group-hover:bg-white/30" />
-             <div className={`w-2 h-2 rounded-full transition-colors duration-300 bg-[#02A5E6] group-hover:bg-white relative z-10`} />
+             <div className="absolute w-4 h-4 rounded-full bg-[#006FF6]/20 animate-pulse group-hover:bg-white/30" />
+             <div className={`w-2 h-2 rounded-full transition-colors duration-300 bg-[#006FF6] group-hover:bg-white relative z-10`} />
           </div>
-          <h3 className={`text-[12px] md:text-[13px] font-bold whitespace-nowrap uppercase tracking-[0.12em] leading-none transition-colors duration-500 text-[#02A5E6] group-hover:text-white`}>
+          <h3 className={`text-[12px] md:text-[13px] font-bold whitespace-nowrap uppercase tracking-[0.12em] leading-none transition-colors duration-500 text-[#006FF6] group-hover:text-white`}>
             {title}
           </h3>
         </div>
@@ -52,9 +52,9 @@ const ModelBox: React.FC<ModelBoxProps> = ({ title, items, className = '' }) => 
         {items.map((item, index) => (
           <li key={index} className="flex items-start gap-3.5">
             <div 
-              className={`w-4 h-4 rounded-full border-2 flex items-center justify-center shrink-0 mt-0.5 transition-all duration-300 border-[#02A5E6] group-hover:border-white/50 group-hover:bg-white/10`}
+              className={`w-4 h-4 rounded-full border-2 flex items-center justify-center shrink-0 mt-0.5 transition-all duration-300 border-[#006FF6] group-hover:border-white/50 group-hover:bg-white/10`}
             >
-              <div className={`w-1.5 h-1.5 rounded-full transition-colors duration-300 bg-[#02A5E6] group-hover:bg-white`} />
+              <div className={`w-1.5 h-1.5 rounded-full transition-colors duration-300 bg-[#006FF6] group-hover:bg-white`} />
             </div>
             <span className="text-[12px] md:text-[13px] font-medium text-slate-600 leading-tight transition-colors duration-500 group-hover:text-white/95">
               {item}
@@ -80,11 +80,11 @@ const ArrowIndicator = ({ direction }: { direction: 'right' | 'left' | 'down' })
     <div className={`flex items-center justify-center transition-transform duration-500 ${rotations[direction]}`}>
       <div className="relative flex items-center justify-center z-20">
         {/* The Target Circle */}
-        <div className="w-7 h-7 md:w-8 md:h-8 rounded-full border border-[#02A5E6]/30 flex items-center justify-center bg-white shadow-sm">
-          <div className="w-2 h-2 rounded-full bg-[#02A5E6] shadow-[0_0_8px_rgba(2,165,230,0.5)]" />
+        <div className="w-7 h-7 md:w-8 md:h-8 rounded-full border border-[#006FF6]/30 flex items-center justify-center bg-white shadow-sm">
+          <div className="w-2 h-2 rounded-full bg-[#006FF6] shadow-[0_0_8px_rgba(2,165,230,0.5)]" />
         </div>
         {/* The Connection Line */}
-        <div className="h-[1.5px] w-8 md:w-10 lg:w-12 bg-[#02A5E6]/60 relative overflow-hidden">
+        <div className="h-[1.5px] w-8 md:w-10 lg:w-12 bg-[#006FF6]/60 relative overflow-hidden">
           <div className="absolute inset-0 bg-white/40 -translate-x-full animate-[flowEffect_2s_infinite]" />
         </div>
         {/* The Precise Arrow Head */}
@@ -142,9 +142,9 @@ const ManagedServicesModel: React.FC = () => {
       <div className="text-center mb-10 max-w-3xl">
         <h1 className="text-3xl sm:text-4xl lg:text-4xl font-black mb-4 tracking-tight">
           <span className="text-slate-800">Managed Services </span>
-          <span className="relative inline-block text-[#02A5E6]">
+          <span className="relative inline-block text-[#006FF6]">
             Delivery Model
-            <span className="absolute -bottom-2 left-0 w-full h-1 rounded-full bg-[#02A5E6] opacity-30 blur-[1px]" />
+            <span className="absolute -bottom-2 left-0 w-full h-1 rounded-full bg-[#006FF6] opacity-30 blur-[1px]" />
           </span>
         </h1>
         <p className="text-slate-500 text-sm md:text-base mt-8 font-medium leading-relaxed">
@@ -171,13 +171,13 @@ const ManagedServicesModel: React.FC = () => {
         />
         
         {/* Subtle Gradient Overlay for added depth */}
-        <div className="absolute inset-0 bg-gradient-to-tr from-[#02A5E6]/5 via-transparent to-transparent pointer-events-none" />
+        <div className="absolute inset-0 bg-gradient-to-tr from-[#006FF6]/5 via-transparent to-transparent pointer-events-none" />
 
         {/* Corner Accent Dots */}
-        <div className="absolute top-0 left-0 w-3 h-3 rounded-full bg-[#02A5E6] -translate-x-1/2 -translate-y-1/2 shadow-[0_0_8px_rgba(2,165,230,0.5)] z-30" />
-        <div className="absolute top-0 right-0 w-3 h-3 rounded-full bg-[#02A5E6] translate-x-1/2 -translate-y-1/2 shadow-[0_0_8px_rgba(2,165,230,0.5)] z-30" />
-        <div className="absolute bottom-0 left-0 w-3 h-3 rounded-full bg-[#02A5E6] -translate-x-1/2 translate-y-1/2 shadow-[0_0_8px_rgba(2,165,230,0.5)] z-30" />
-        <div className="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-[#02A5E6] translate-x-1/2 translate-y-1/2 shadow-[0_0_8px_rgba(2,165,230,0.5)] z-30" />
+        <div className="absolute top-0 left-0 w-3 h-3 rounded-full bg-[#006FF6] -translate-x-1/2 -translate-y-1/2 shadow-[0_0_8px_rgba(2,165,230,0.5)] z-30" />
+        <div className="absolute top-0 right-0 w-3 h-3 rounded-full bg-[#006FF6] translate-x-1/2 -translate-y-1/2 shadow-[0_0_8px_rgba(2,165,230,0.5)] z-30" />
+        <div className="absolute bottom-0 left-0 w-3 h-3 rounded-full bg-[#006FF6] -translate-x-1/2 translate-y-1/2 shadow-[0_0_8px_rgba(2,165,230,0.5)] z-30" />
+        <div className="absolute bottom-0 right-0 w-3 h-3 rounded-full bg-[#006FF6] translate-x-1/2 translate-y-1/2 shadow-[0_0_8px_rgba(2,165,230,0.5)] z-30" />
 
         <div className="flex flex-col items-center w-full relative z-10">
           

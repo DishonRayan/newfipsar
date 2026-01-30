@@ -170,7 +170,7 @@ export const ServicePricingTable: React.FC = () => {
   const getHeaderStyles = (type: PlanType) => {
     switch (type) {
       case PlanType.SILVER:
-        return 'bg-[#02A5E6] text-white'; 
+        return 'bg-[#006FF6] text-white'; 
       case PlanType.GOLD:
         return 'bg-[#3989FF] text-white'; 
       case PlanType.PLATINUM:
@@ -210,7 +210,7 @@ export const ServicePricingTable: React.FC = () => {
                   Service Plans
             </h2>
             {/* Underline */}
-            <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 w-20 h-1 bg-[#02A5E6] rounded-full"></div>
+            <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 w-20 h-1 bg-[#006FF6] rounded-full"></div>
           </div>
           <p className="mt-8 text-lg text-slate-600 max-w-2xl font-light leading-relaxed">
           {/* Select a service level that matches your business needs. From essential coverage to enterprise-grade management. */}
@@ -230,7 +230,7 @@ export const ServicePricingTable: React.FC = () => {
             let activeClass = '';
             
             if (isActive) {
-               if (plan === PlanType.SILVER) activeClass = 'bg-[#02A5E6] text-white';
+               if (plan === PlanType.SILVER) activeClass = 'bg-[#006FF6] text-white';
                if (plan === PlanType.GOLD) activeClass = 'bg-[#3989FF] text-white';
                if (plan === PlanType.PLATINUM) activeClass = 'bg-[#1560CE] text-white';
             } else {
@@ -264,7 +264,7 @@ export const ServicePricingTable: React.FC = () => {
                const isPricing = row.id === 'pricing';
                
                let pricingColor = 'text-slate-700';
-               if (activeTab === PlanType.SILVER) pricingColor = 'text-[#02A5E6]';
+               if (activeTab === PlanType.SILVER) pricingColor = 'text-[#006FF6]';
                if (activeTab === PlanType.GOLD) pricingColor = 'text-[#3989FF]';
                if (activeTab === PlanType.PLATINUM) pricingColor = 'text-[#1560CE]';
 
@@ -299,8 +299,8 @@ export const ServicePricingTable: React.FC = () => {
                   </div>
                 </th>
 
-                {/* Silver Header (#02A5E6) */}
-                <th className="w-1/4 bg-[#02A5E6] p-0 align-bottom border-l border-white/10">
+                {/* Silver Header (#006FF6) */}
+                <th className="w-1/4 bg-[#006FF6] p-0 align-bottom border-l border-white/10">
                   <div className="p-6">
                     <h3 className="text-white text-2xl font-bold mb-1">Silver</h3>
                     <p className="text-white/90 text-sm font-medium">Essential support for steady operations</p>
@@ -349,7 +349,7 @@ export const ServicePricingTable: React.FC = () => {
 
                     {/* Silver Value */}
                     <td className={`${cellPadding} border-r border-slate-100 align-top`}>
-                       {renderCellContent(row.silver, !!row.isList, isPricing, 'text-[#02A5E6]')}
+                       {renderCellContent(row.silver, !!row.isList, isPricing, 'text-[#006FF6]')}
                     </td>
 
                     {/* Gold Value */}
@@ -372,7 +372,7 @@ export const ServicePricingTable: React.FC = () => {
     </div>
 
 
-     <div className="relative overflow-hidden rounded-2xl bg-[#02A5E6] shadow-2xl mt-16 mb-12">
+     <div className="relative overflow-hidden rounded-2xl bg-[#006FF6] shadow-2xl mt-16 mb-12">
       {/* Decorative background elements */}
       <div className="absolute top-0 left-0 -translate-x-1/2 -translate-y-1/2 w-64 h-64 bg-white/10 rounded-full blur-3xl pointer-events-none"></div>
       <div className="absolute bottom-0 right-0 translate-x-1/3 translate-y-1/3 w-80 h-80 bg-white/10 rounded-full blur-3xl pointer-events-none"></div>
@@ -387,7 +387,7 @@ export const ServicePricingTable: React.FC = () => {
         </p>
         
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6">
-          <button className="w-full sm:w-auto px-8 py-4 bg-white text-[#02A5E6] hover:text-[#1560CE] font-bold rounded-xl shadow-lg hover:shadow-xl hover:bg-slate-50 transition-all duration-300 transform hover:-translate-y-0.5 flex items-center justify-center gap-2 group">
+          <button className="w-full sm:w-auto px-8 py-4 bg-white text-[#006FF6] hover:text-[#1560CE] font-bold rounded-xl shadow-lg hover:shadow-xl hover:bg-slate-50 transition-all duration-300 transform hover:-translate-y-0.5 flex items-center justify-center gap-2 group">
             <MessageCircle className="w-5 h-5 group-hover:scale-110 transition-transform duration-200" />
             <span>Talk to Our Experts</span>
           </button>

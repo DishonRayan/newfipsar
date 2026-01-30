@@ -4,13 +4,13 @@ import ApplyFormModal from './ApplyFormModal';
 
 /**
  * CareerSection Component
- * Uses the vibrant blue gradient design (#02A5E6).
+ * Uses the vibrant blue gradient design (#006FF6).
  * Integrates the Lightbulb and Splatter SVGs as background decorations.
  * Constrained to a wider container width (max-w-7xl).
  * Title redesigned to match the 'Results You Can Expect' visual style with a white underline.
  */
 const Whywork: React.FC = () => {
-  const BRAND_BLUE = "#02A5E6";
+  const BRAND_BLUE = "#006FF6";
   const [isModalOpen, setIsModalOpen] = useState(false);
   return (
 
@@ -80,7 +80,7 @@ const Whywork: React.FC = () => {
             </span>
             
             <button 
-              className="group flex items-center gap-2 bg-white text-[#02A5E6] px-8 py-3 rounded-full font-bold text-sm md:text-base transition-all duration-300 shadow-xl hover:shadow-2xl hover:scale-105 active:scale-95"
+              className="group flex items-center gap-2 bg-white text-[#006FF6] px-8 py-3 rounded-full font-bold text-sm md:text-base transition-all duration-300 shadow-xl hover:shadow-2xl hover:scale-105 active:scale-95"
             //   onClick={() => window.open('https://fipsar.com/careers', '_blank')}
             //   onClick={() =>}
                           onClick={() => setIsModalOpen(true)}            

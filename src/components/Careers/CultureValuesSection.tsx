@@ -57,8 +57,8 @@ const CultureValuesSection: React.FC = () => {
   ];
 
   return (
-    // <section className="relative overflow-hidden rounded-[2.5rem] bg-[#02A5E6] py-14 px-6 lg:py-16 lg:px-14 shadow-[0_30px_80px_-20px_rgba(2,165,230,0.4)]">
-    <section className="relative overflow-hidden  bg-[#02A5E6] py-14 px-6 lg:py-16 lg:px-14 shadow-[0_30px_80px_-20px_rgba(2,165,230,0.4)]">
+    // <section className="relative overflow-hidden rounded-[2.5rem] bg-[#006FF6] py-14 px-6 lg:py-16 lg:px-14 shadow-[0_30px_80px_-20px_rgba(2,165,230,0.4)]">
+    <section className="relative overflow-hidden  bg-[#006FF6] py-14 px-6 lg:py-16 lg:px-14 shadow-[0_30px_80px_-20px_rgba(2,165,230,0.4)]">
       
       {/* --- MULTI-LAYERED IMPRESSIVE BACKGROUND --- */}
       
@@ -125,7 +125,7 @@ const CultureValuesSection: React.FC = () => {
       </div>
 
       {/* Overlay Gradients for Depth */}
-      <div className="absolute inset-0 bg-gradient-to-tr from-[#02A5E6]/60 via-transparent to-black/30 pointer-events-none z-0"></div>
+      <div className="absolute inset-0 bg-gradient-to-tr from-[#006FF6]/60 via-transparent to-black/30 pointer-events-none z-0"></div>
 
       {/* --- CONTENT AREA --- */}
       <div className="relative z-10 flex flex-col lg:flex-row gap-10 lg:gap-14 items-start">
@@ -159,9 +159,9 @@ const CultureValuesSection: React.FC = () => {
 
             {/* CTA Button */}
             {/* <div className="pt-3">
-              <button className="group flex items-center px-8 py-4 bg-white text-[#02A5E6] font-black text-sm rounded-xl hover:bg-blue-50 hover:scale-[1.05] transition-all duration-300 shadow-[0_15px_40px_rgba(0,0,0,0.2)] active:scale-95">
+              <button className="group flex items-center px-8 py-4 bg-white text-[#006FF6] font-black text-sm rounded-xl hover:bg-blue-50 hover:scale-[1.05] transition-all duration-300 shadow-[0_15px_40px_rgba(0,0,0,0.2)] active:scale-95">
                 Join Our Team
-                <div className="ml-3 p-1 bg-[#02A5E6]/5 rounded-lg transform group-hover:translate-x-1 transition-transform">
+                <div className="ml-3 p-1 bg-[#006FF6]/5 rounded-lg transform group-hover:translate-x-1 transition-transform">
                   <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} d="M14 5l7 7m0 0l-7 7m7-7H3" />
                   </svg>
@@ -180,20 +180,20 @@ const CultureValuesSection: React.FC = () => {
                 className={`group relative p-6 rounded-[2rem] bg-white/95 backdrop-blur-xl border border-white/40 shadow-[0_15px_35px_-10px_rgba(0,0,0,0.15)] hover:shadow-[0_30px_70px_-20px_rgba(0,0,0,0.3)] transition-all duration-500 hover:-translate-y-2 flex flex-col ${index === values.length - 1 && values.length % 2 !== 0 ? 'md:col-span-2' : ''}`}
               >
                 {/* Floating Big Index Number */}
-                <div className="absolute top-5 right-7 text-5xl font-black text-slate-100/80 select-none group-hover:text-[#02A5E6]/10 transition-colors pointer-events-none tracking-tighter">
+                <div className="absolute top-5 right-7 text-5xl font-black text-slate-100/80 select-none group-hover:text-[#006FF6]/10 transition-colors pointer-events-none tracking-tighter">
                   {String(index + 1).padStart(2, '0')}
                 </div>
 
                 <div className="relative z-10 flex flex-col h-full">
                   {/* Icon Wrapper */}
-                  <div className="mb-4 w-12 h-12 rounded-xl bg-slate-50 flex items-center justify-center text-[#02A5E6] shadow-[inset_0_2px_8px_rgba(0,0,0,0.04)] border border-slate-100 group-hover:bg-[#02A5E6] group-hover:text-white transition-all duration-500 group-hover:shadow-[0_10px_25px_rgba(2,165,230,0.35)] ">
+                  <div className="mb-4 w-12 h-12 rounded-xl bg-slate-50 flex items-center justify-center text-[#006FF6] shadow-[inset_0_2px_8px_rgba(0,0,0,0.04)] border border-slate-100 group-hover:bg-[#006FF6] group-hover:text-white transition-all duration-500 group-hover:shadow-[0_10px_25px_rgba(2,165,230,0.35)] ">
                     <div className="transform  transition-transform duration-500">
                       {value.icon}
                     </div>
                   </div>
 
                   {/* Typography */}
-                  <h3 className="text-lg font-black text-slate-900 mb-1.5 tracking-tight group-hover:text-[#02A5E6] transition-colors duration-300 leading-tight">
+                  <h3 className="text-lg font-black text-slate-900 mb-1.5 tracking-tight group-hover:text-[#006FF6] transition-colors duration-300 leading-tight">
                     {value.title}
                   </h3>
                   
@@ -204,7 +204,7 @@ const CultureValuesSection: React.FC = () => {
 
                 {/* Subtle Internal Card Connectivity Path */}
                 <div className="absolute bottom-6 right-6 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
-                  <svg className="w-8 h-8 text-[#02A5E6]/10" viewBox="0 0 24 24" fill="currentColor">
+                  <svg className="w-8 h-8 text-[#006FF6]/10" viewBox="0 0 24 24" fill="currentColor">
                     <path d="M12 2L4.5 20.29l.71.71L12 18l6.79 3 .71-.71z" />
                   </svg>
                 </div>

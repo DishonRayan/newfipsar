@@ -52,36 +52,36 @@ const FEATURES: FeatureProps[] = [
   }
 ];
 
-// --- Minimalist Visualizations (Custom Color #02A5E6) ---
+// --- Minimalist Visualizations (Custom Color #006FF6) ---
 
 const VizGlobe = () => (
   <div className="relative w-40 h-40 flex items-center justify-center">
     <motion.div 
       animate={{ rotate: 360 }}
       transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
-      className="absolute inset-0 rounded-full border border-dashed border-[#02A5E6]/30"
+      className="absolute inset-0 rounded-full border border-dashed border-[#006FF6]/30"
     />
     <motion.div 
       animate={{ rotate: -360 }}
       transition={{ duration: 15, repeat: Infinity, ease: "linear" }}
-      className="absolute inset-4 rounded-full border border-dotted border-[#02A5E6]/50"
+      className="absolute inset-4 rounded-full border border-dotted border-[#006FF6]/50"
     />
-    <div className="bg-[#02A5E6]/10 p-6 rounded-full relative z-10">
-      <Globe2 size={48} className="text-[#02A5E6]" />
+    <div className="bg-[#006FF6]/10 p-6 rounded-full relative z-10">
+      <Globe2 size={48} className="text-[#006FF6]" />
     </div>
-    <div className="absolute top-2 right-4 w-3 h-3 bg-[#02A5E6] rounded-full animate-ping" />
+    <div className="absolute top-2 right-4 w-3 h-3 bg-[#006FF6] rounded-full animate-ping" />
   </div>
 );
 
 const VizClock = () => (
   <div className="relative w-40 h-40 flex items-center justify-center bg-white rounded-full border border-gray-100 shadow-sm">
-    <div className="absolute inset-2 rounded-full border border-[#02A5E6]/20" />
+    <div className="absolute inset-2 rounded-full border border-[#006FF6]/20" />
     <motion.div 
       animate={{ rotate: 360 }}
       transition={{ duration: 8, repeat: Infinity, ease: "linear" }}
-      className="absolute inset-0 rounded-full border-t-2 border-[#02A5E6]"
+      className="absolute inset-0 rounded-full border-t-2 border-[#006FF6]"
     />
-    <Clock size={48} className="text-[#02A5E6] relative z-10" />
+    <Clock size={48} className="text-[#006FF6] relative z-10" />
   </div>
 );
 
@@ -93,11 +93,11 @@ const VizTarget = () => (
         initial={{ scale: 0.8, opacity: 0 }}
         animate={{ scale: 1.2, opacity: 0 }}
         transition={{ duration: 2, repeat: Infinity, delay: i * 0.6 }}
-        className="absolute inset-0 border border-[#02A5E6] rounded-full"
+        className="absolute inset-0 border border-[#006FF6] rounded-full"
       />
     ))}
-    <div className="bg-white p-6 rounded-full border-4 border-[#02A5E6]/10 shadow-sm relative z-10">
-      <Target size={48} className="text-[#02A5E6]" />
+    <div className="bg-white p-6 rounded-full border-4 border-[#006FF6]/10 shadow-sm relative z-10">
+      <Target size={48} className="text-[#006FF6]" />
     </div>
   </div>
 );
@@ -110,7 +110,7 @@ const VizChart = () => (
         initial={{ height: 10 }}
         animate={{ height: `${h}%` }}
         transition={{ duration: 0.8, delay: i * 0.1, ease: "backOut" }}
-        className="w-4 bg-[#02A5E6] rounded-t-md"
+        className="w-4 bg-[#006FF6] rounded-t-md"
       />
     ))}
   </div>
@@ -121,11 +121,11 @@ const VizShield = () => (
     <motion.div 
       animate={{ scale: [1, 1.1, 1] }}
       transition={{ duration: 2, repeat: Infinity }}
-      className="absolute inset-0 bg-[#02A5E6]/10 rounded-full opacity-50"
+      className="absolute inset-0 bg-[#006FF6]/10 rounded-full opacity-50"
     />
-    <ShieldAlert size={64} className="text-[#02A5E6] relative z-10" />
+    <ShieldAlert size={64} className="text-[#006FF6] relative z-10" />
     <div className="absolute bottom-2 right-8 bg-white shadow-md p-1.5 rounded-full">
-       <CheckCircle2 size={16} className="text-[#02A5E6]" />
+       <CheckCircle2 size={16} className="text-[#006FF6]" />
     </div>
   </div>
 );
@@ -167,14 +167,14 @@ const DeliveryModel: React.FC = () => {
               Delivery Model
             </h2>
             {/* Underline */}
-            {/* <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 w-20 h-1 bg-[#02A5E6] rounded-full"></div>
+            {/* <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 w-20 h-1 bg-[#006FF6] rounded-full"></div>
         <h2 className="text-3xl md:text-4xl font-bold text-gray-900 tracking-tight">
-          Delivery <span className="text-[#02A5E6]">Model</span>
+          Delivery <span className="text-[#006FF6]">Model</span>
         </h2> */}
         {/* <p className="text-gray-500 font-medium max-w-lg mx-auto">
           Global Delivery. Local Excellence. A unified approach to ensure quality, speed and reliability.
         </p> */}
-        <div className="w-16 h-1 bg-[#02A5E6] mx-auto rounded-full mt-4" />
+        <div className="w-16 h-1 bg-[#006FF6] mx-auto rounded-full mt-4" />
       </div>
 
       {/* Main Card */}
@@ -199,7 +199,7 @@ const DeliveryModel: React.FC = () => {
                 <div className="flex items-center gap-4">
                   <div className={`
                     p-2.5 rounded-lg transition-colors duration-300
-                    ${activeId === feature.id ? 'bg-[#02A5E6] text-white' : 'bg-gray-200 text-gray-500 group-hover:bg-gray-300 group-hover:text-gray-700'}
+                    ${activeId === feature.id ? 'bg-[#006FF6] text-white' : 'bg-gray-200 text-gray-500 group-hover:bg-gray-300 group-hover:text-gray-700'}
                   `}>
                     <feature.icon size={20} strokeWidth={2} />
                   </div>
@@ -209,7 +209,7 @@ const DeliveryModel: React.FC = () => {
                 </div>
                 
                 {activeId === feature.id && (
-                  <ChevronRight size={16} className="text-[#02A5E6]" />
+                  <ChevronRight size={16} className="text-[#006FF6]" />
                 )}
               </button>
             ))}
@@ -221,7 +221,7 @@ const DeliveryModel: React.FC = () => {
           
           {/* Background Patterns */}
           <div className="absolute inset-0 overflow-hidden pointer-events-none">
-             <div className="absolute -top-24 -right-24 w-64 h-64 bg-[#02A5E6]/10 rounded-full blur-3xl" />
+             <div className="absolute -top-24 -right-24 w-64 h-64 bg-[#006FF6]/10 rounded-full blur-3xl" />
              <div className="absolute -bottom-24 -left-24 w-64 h-64 bg-gray-100 rounded-full blur-3xl" />
           </div>
 
@@ -249,7 +249,7 @@ const DeliveryModel: React.FC = () => {
           </AnimatePresence>
 
           {/* Simple Progress Bar at bottom */}
-          <div className="absolute bottom-0 left-0 h-1 bg-[#02A5E6] transition-all duration-300 ease-linear"
+          <div className="absolute bottom-0 left-0 h-1 bg-[#006FF6] transition-all duration-300 ease-linear"
                style={{ width: `${((activeId + 1) / FEATURES.length) * 100}%` }}
           />
         </div>

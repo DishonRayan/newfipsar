@@ -64,7 +64,7 @@ const NewwhyChoose: React.FC = () => {
     {
       icon: ShieldCheck,
       title: 'Security & Compliance',
-      description: 'Security & compliance first SOC 2, ISO, GDPR-aligned processes.'
+      description: ' Supporting HIPAA, GDPR, SOC 2 & GxP-aligned data platforms for regulated life sciences organizations.'
     },
     {
       icon: BarChart,
@@ -80,7 +80,7 @@ const NewwhyChoose: React.FC = () => {
   
   // Placeholder background image URL - change this to your actual image path
   const backgroundImagePath = homebg
-  const primaryColor = '#02A5E6';
+  const primaryColor = '#006FF6';
 
   return (
 
@@ -234,11 +234,11 @@ const NewwhyChoose: React.FC = () => {
             <div className="w-24 h-1 bg-brand-500 mx-auto mb-8 rounded-full"></div>
             <p className="text-xl md:text-xl text-slate-700 font-medium leading-relaxed">
               
-              From data platforms and analytics systems to cloud operations and compliance controls, we take full ownership of your data ecosystem. 
+             From data platforms and analytics systems to cloud operations and compliance controls, we take full ownership of your data ecosystem.  
                {/* infrastructure to end-user support, cybersecurity, cloud and compliance — we take full ownership of your IT environment. */}
             </p>
             <p className="text-lg text-slate-500 mt-6 font-medium">
-              One partner. One predictable cost. <span className="text-brand-600 font-bold">Zero headaches.</span>
+             One trusted partner. Predictable cost. <span className="text-brand-600 font-bold">Compliance-Ready operations</span>
             </p>
           </div>
         </div>

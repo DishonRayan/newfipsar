@@ -111,7 +111,7 @@
     ]
   };
 
-  const THEME_COLOR = '#02A5E6';
+  const THEME_COLOR = '#006FF6';
 
   export const DeliverablesScrollSpy: React.FC = () => {
     const [activeId, setActiveId] = useState<string>(SCROLLSPY_SECTIONS[0].id);
@@ -179,7 +179,7 @@
           <h2 className="text-4xl md:text-4xl font-serif font-black text-slate-900 tracking-tight ">
             What We Deliver
           </h2>
-          <div className="mt-4 w-20 h-1 bg-[#02A5E6]  mx-auto rounded-full"></div>
+          <div className="mt-4 w-20 h-1 bg-[#006FF6]  mx-auto rounded-full"></div>
         </div>
 
         <div className="lg:grid lg:grid-cols-12 lg:gap-10 relative">
@@ -195,7 +195,7 @@
                 
                 {/* Dynamic Progress Line */}
                 <div 
-                  className="absolute left-[35px] top-6 w-[2px] bg-[#02A5E6] z-0 rounded-full transition-all duration-500 ease-out"
+                  className="absolute left-[35px] top-6 w-[2px] bg-[#006FF6] z-0 rounded-full transition-all duration-500 ease-out"
                   style={{ height: `${Math.max(0, progressHeight)}px` }}
                 ></div>
 
@@ -216,7 +216,7 @@
                           <div 
                             className={`flex-shrink-0 w-10 h-10 rounded-full border-2 transition-all duration-500 flex items-center justify-center z-20 ${
                               isActive 
-                                ? 'border-[#02A5E6] bg-[#02A5E6] shadow-lg shadow-blue-200 scale-110' 
+                                ? 'border-[#006FF6] bg-[#006FF6] shadow-lg shadow-blue-200 scale-110' 
                                 : 'bg-white border-slate-200 group-hover:border-slate-300'
                             }`}
                           >
@@ -226,11 +226,11 @@
                           {/* Label Card / Text */}
                           <div className="ml-5 flex-grow transition-all duration-500">
                             {isActive ? (
-                              <div className="bg-white border-l-4 border-[#02A5E6] shadow-lg shadow-slate-200/50 rounded-r-xl rounded-l-sm py-3 px-5 flex items-center justify-between transform translate-x-2 transition-all duration-500">
+                              <div className="bg-white border-l-4 border-[#006FF6] shadow-lg shadow-slate-200/50 rounded-r-xl rounded-l-sm py-3 px-5 flex items-center justify-between transform translate-x-2 transition-all duration-500">
                                 <span className="font-bold text-base text-slate-800">
                                   {section.title}
                                 </span>
-                                <ArrowRight className="w-4 h-4 text-[#02A5E6] animate-pulse" />
+                                <ArrowRight className="w-4 h-4 text-[#006FF6] animate-pulse" />
                               </div>
                             ) : (
                               <span className="text-lg font-medium text-slate-400 group-hover:text-slate-600 transition-colors px-5 block py-2">
@@ -260,7 +260,7 @@
                 <div className="relative bg-white rounded-[1.5rem] p-6 lg:p-8 shadow-[0_2px_20px_rgba(0,0,0,0.03)] border border-slate-100 transition-all duration-500 hover:shadow-[0_20px_50px_-12px_rgba(2,165,230,0.15)] hover:border-blue-100 group overflow-hidden">
                   
                   {/* Decorative Gradient Accent (Top Right) */}
-                  <div className="absolute top-0 right-0 w-64 h-64 bg-gradient-to-br from-[#02A5E6]/5 to-transparent rounded-bl-[100px] pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
+                  <div className="absolute top-0 right-0 w-64 h-64 bg-gradient-to-br from-[#006FF6]/5 to-transparent rounded-bl-[100px] pointer-events-none opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
 
                   {/* Animated Background Watermark */}
                   <div 
@@ -275,16 +275,16 @@
                     
                     {/* Glowing Icon Box */}
                     <div className="relative flex-shrink-0">
-                      <div className="absolute inset-0 bg-[#02A5E6] blur-2xl opacity-0 group-hover:opacity-20 transition-opacity duration-700 rounded-full"></div>
+                      <div className="absolute inset-0 bg-[#006FF6] blur-2xl opacity-0 group-hover:opacity-20 transition-opacity duration-700 rounded-full"></div>
                       <div 
                         className="relative w-14 h-14 sm:w-16 sm:h-16 rounded-2xl flex items-center justify-center bg-gradient-to-br from-white to-slate-50 border border-slate-100 shadow-sm transition-all duration-500 group-hover:shadow-md group-hover:scale-105 group-hover:rotate-2 group-hover:border-blue-100"
                       >
-                        {React.cloneElement(section.icon as React.ReactElement<any>, { className: 'w-7 h-7 sm:w-8 sm:h-8 text-[#02A5E6]' })}
+                        {React.cloneElement(section.icon as React.ReactElement<any>, { className: 'w-7 h-7 sm:w-8 sm:h-8 text-[#006FF6]' })}
                       </div>
                     </div>
 
                     <div className="pt-1">
-                      <h3 className="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight group-hover:text-[#02A5E6] transition-colors duration-300">
+                      <h3 className="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight group-hover:text-[#006FF6] transition-colors duration-300">
                         {section.title}
                       </h3>
                       <p className="text-base sm:text-lg text-slate-500 mt-1 font-medium leading-relaxed">
@@ -301,8 +301,8 @@
                         className="group/item flex items-start p-3 sm:p-4 rounded-xl bg-slate-50/50 border border-slate-100 transition-all duration-300 hover:bg-white hover:shadow-lg hover:shadow-blue-900/5 hover:border-blue-100 hover:-translate-y-0.5 cursor-default"
                       >
                         {/* Interactive Checkmark */}
-                        <div className="flex-shrink-0 mt-0.5 mr-3 w-6 h-6 rounded-full bg-blue-50/50 flex items-center justify-center transition-colors duration-300 group-hover/item:bg-[#02A5E6]">
-                          <CheckCircle2 className="w-3.5 h-3.5 text-[#02A5E6] transition-colors duration-300 group-hover/item:text-white" />
+                        <div className="flex-shrink-0 mt-0.5 mr-3 w-6 h-6 rounded-full bg-blue-50/50 flex items-center justify-center transition-colors duration-300 group-hover/item:bg-[#006FF6]">
+                          <CheckCircle2 className="w-3.5 h-3.5 text-[#006FF6] transition-colors duration-300 group-hover/item:text-white" />
                         </div>
                         <span className="text-slate-600 font-medium text-sm sm:text-base leading-relaxed group-hover/item:text-slate-900 transition-colors">
                           {item.text}

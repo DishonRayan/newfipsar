@@ -306,7 +306,7 @@ const InsightsSection: React.FC = () => {
 
 
         {/* === SECTION 2: RESOURCE HUB (Enhanced Tabs & Cards) === */}
-        <div className="bg-[#02A5E6] rounded-2xl md:rounded-[2.5rem] p-6 md:p-10 shadow-xl shadow-blue-900/10 relative overflow-hidden">
+        <div className="bg-[#006FF6] rounded-2xl md:rounded-[2.5rem] p-6 md:p-10 shadow-xl shadow-blue-900/10 relative overflow-hidden">
           
            {/* Decorative background element for the blue section */}
            <div className="absolute top-0 right-0 p-12 opacity-10 pointer-events-none">
@@ -337,14 +337,14 @@ const InsightsSection: React.FC = () => {
                     className={`
                       snap-start relative flex-shrink-0 flex items-center gap-2.5 px-6 py-3 rounded-full text-sm font-bold whitespace-nowrap transition-all duration-300 border group
                       ${isActive 
-                        ? 'bg-white border-white text-[#02A5E6] shadow-[0_8px_20px_rgba(0,0,0,0.15)] scale-105 z-10 translate-y-[-2px]' 
+                        ? 'bg-white border-white text-[#006FF6] shadow-[0_8px_20px_rgba(0,0,0,0.15)] scale-105 z-10 translate-y-[-2px]' 
                         : 'bg-white/10 border-white/10 text-white hover:bg-white/20 hover:border-white/30 backdrop-blur-sm'
                       }
                     `}
                   >
                     <span className={`
                        flex items-center justify-center w-6 h-6 rounded-full transition-colors duration-300
-                       ${isActive ? 'bg-blue-50 text-[#02A5E6]' : 'bg-transparent text-white/80 group-hover:text-white'}
+                       ${isActive ? 'bg-blue-50 text-[#006FF6]' : 'bg-transparent text-white/80 group-hover:text-white'}
                     `}>
                         {React.cloneElement(category.icon as React.ReactElement<{ className?: string }>, { className: "w-4 h-4" })}
                     </span>
@@ -352,7 +352,7 @@ const InsightsSection: React.FC = () => {
                         {category.label}
                     </span>
                     {isActive && (
-                        <span className="absolute -bottom-1 left-1/2 -translate-x-1/2 w-1.5 h-1.5 bg-[#02A5E6] rounded-full opacity-0" />
+                        <span className="absolute -bottom-1 left-1/2 -translate-x-1/2 w-1.5 h-1.5 bg-[#006FF6] rounded-full opacity-0" />
                     )}
                   </button>
                 );
@@ -381,7 +381,7 @@ const InsightsSection: React.FC = () => {
                   />
                   {/* Floating Category Badge */}
                   {/* <div className="absolute top-3 left-3 md:top-4 md:left-4">
-                      <span className="px-2.5 py-1 md:px-3 md:py-1.5 bg-white/95 backdrop-blur-md text-[9px] md:text-[10px] font-bold tracking-wider uppercase text-[#02A5E6] rounded-full shadow-sm ring-1 ring-black/5">
+                      <span className="px-2.5 py-1 md:px-3 md:py-1.5 bg-white/95 backdrop-blur-md text-[9px] md:text-[10px] font-bold tracking-wider uppercase text-[#006FF6] rounded-full shadow-sm ring-1 ring-black/5">
                         {item.category}
                       </span>
                   </div> */}
@@ -389,7 +389,7 @@ const InsightsSection: React.FC = () => {
 
                 {/* Content Area */}
                 <div className="p-5 md:p-6 flex flex-col flex-1">
-                  <h3 className="text-base md:text-md font-medium text-slate-800 leading-snug mb-3 group-hover:text-[#02A5E6] transition-colors line-clamp-3">
+                  <h3 className="text-base md:text-md font-medium text-slate-800 leading-snug mb-3 group-hover:text-[#006FF6] transition-colors line-clamp-3">
                     {item.title}
                   </h3>
                   
@@ -398,7 +398,7 @@ const InsightsSection: React.FC = () => {
                         Read
                       </span>
                       
-                      <div className="w-8 h-8 md:w-8 md:h-8 rounded-full border border-slate-200 flex items-center justify-center text-slate-400 group-hover:border-[#02A5E6] group-hover:bg-[#02A5E6] group-hover:text-white transition-all duration-300">
+                      <div className="w-8 h-8 md:w-8 md:h-8 rounded-full border border-slate-200 flex items-center justify-center text-slate-400 group-hover:border-[#006FF6] group-hover:bg-[#006FF6] group-hover:text-white transition-all duration-300">
                           <ArrowUpRight className="w-3 h-3 md:w-3.5 md:h-3.5 transform group-hover:rotate-45 transition-transform duration-300" />
                       </div>
                   </div> */}

@@ -16,7 +16,7 @@ const NewHero: React.FC = () => {
     <svg 
       viewBox="0 0 24 24" 
       fill="none" 
-      stroke="#02A5E6" 
+      stroke="#006FF6" 
       strokeWidth="2" 
       strokeLinecap="round" 
       strokeLinejoin="round" 
@@ -29,7 +29,7 @@ const NewHero: React.FC = () => {
     const StarIcon = () => (
     <svg 
       viewBox="0 0 24 24" 
-      fill="#02A5E6" 
+      fill="#006FF6" 
       className="w-7 h-7"
     >
       <path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" />
@@ -129,11 +129,11 @@ const NewHero: React.FC = () => {
       
       {/* Enhanced Backdrop: Floating Blurred Blobs (Atmospheric Glow) */}
       <div 
-        className="absolute top-[20%] right-[-10%] w-[500px] h-[500px] bg-[#02A5E6]/10 rounded-full blur-[120px] pointer-events-none transition-transform duration-1000 ease-out"
+        className="absolute top-[20%] right-[-10%] w-[500px] h-[500px] bg-[#006FF6]/10 rounded-full blur-[120px] pointer-events-none transition-transform duration-1000 ease-out"
         style={{ transform: `translate(${mousePos.x * -20}px, ${mousePos.y * -20}px)` }}
       />
       <div 
-        className="absolute bottom-[10%] left-[-10%] w-[400px] h-[400px] bg-[#02A5E6]/5 rounded-full blur-[100px] pointer-events-none transition-transform duration-1000 ease-out"
+        className="absolute bottom-[10%] left-[-10%] w-[400px] h-[400px] bg-[#006FF6]/5 rounded-full blur-[100px] pointer-events-none transition-transform duration-1000 ease-out"
         style={{ transform: `translate(${mousePos.x * 30}px, ${mousePos.y * 30}px)` }}
       />
 
@@ -156,7 +156,7 @@ const NewHero: React.FC = () => {
         style={{
           width: '200px',
           height: '200px',
-          backgroundImage: 'radial-gradient(#02A5E6 3px, transparent 2px)',
+          backgroundImage: 'radial-gradient(#006FF6 3px, transparent 2px)',
           // backgroundImage: `url(${leftbd})`,
           backgroundSize: '24px 24px',
           transform: `translate(${mousePos.x * 20}px, ${mousePos.y * 20}px)`,
@@ -169,7 +169,7 @@ const NewHero: React.FC = () => {
         style={{
           width: '280px',
           height: '280px',
-          backgroundImage: 'radial-gradient(#02A5E6 3px, transparent 2px)',
+          backgroundImage: 'radial-gradient(#006FF6 3px, transparent 2px)',
           backgroundSize: '24px 24px',
           transform: `translate(${mousePos.x * -30}px, ${mousePos.y * -30}px)`,
         }}
@@ -178,19 +178,19 @@ const NewHero: React.FC = () => {
       <div className="container mx-auto px-6 relative z-20 pt-28 md:pt-44">
 
          <div className="flex justify-center mb-8">
-                <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#02A5E6]/5 border border-[#02A5E6]/20 text-[#02A5E6] text-xs font-bold tracking-widest uppercase shadow-sm shadow-blue-100 backdrop-blur-sm">
+                <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#006FF6]/5 border border-[#006FF6]/20 text-[#006FF6] text-xs font-bold tracking-widest uppercase shadow-sm shadow-blue-100 backdrop-blur-sm">
                 <span className="relative flex h-2 w-2">
-                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#02A5E6] opacity-75"></span>
-                    <span className="relative inline-flex rounded-full h-2 w-2 bg-[#02A5E6]"></span>
+                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#006FF6] opacity-75"></span>
+                    <span className="relative inline-flex rounded-full h-2 w-2 bg-[#006FF6]"></span>
                 </span>
                   Partnership
                 </div>
             </div>
         {/* Main Headline - Compact and strictly 3 lines */}
         <div className={`max-w-4xl mx-auto text-center mb-10 entrance-anim ${isVisible ? 'visible' : ''}`}>
-          <h1 className="text-[20px] md:text-[34px] font-bold text-[#02A5E6] leading-[1.3] md:leading-[1.25] tracking-tight">
-            Powering Innovation  <span className="text-[#0056B3] cursor-default"> Through </span>   <br className="hidden md:block" />
-             <span className="text-[#0056B3] cursor-default">  Strategic Collaboration</span>
+          <h1 className="text-[20px] md:text-[34px] font-bold text-[#006FF6] leading-[1.3] md:leading-[1.25] tracking-tight">
+            Powering Innovation  <span className="text-[#424242] cursor-default"> Through </span>   <br className="hidden md:block" />
+             <span className="text-[#424242] cursor-default">  Strategic Collaboration</span>
           </h1>
         </div>
 
@@ -200,16 +200,16 @@ const NewHero: React.FC = () => {
           {/* Card 1 */}
 <div className="relative group cursor-default">
           {/* Circular Badge - Left Top */}
-          <div className="absolute -top-6 -left-6 z-20 w-16 h-16 bg-white rounded-full border border-[#02A5E61a] shadow-[0_4px_20px_rgba(2,165,230,0.15)] flex items-center justify-center overflow-visible transition-all duration-500 ease-out group-hover:scale-110 group-hover:rotate-6 group-hover:shadow-[0_8px_30px_rgba(2,165,230,0.3)]">
+          <div className="absolute -top-6 -left-6 z-20 w-16 h-16 bg-white rounded-full border border-[#006FF61a] shadow-[0_4px_20px_rgba(2,165,230,0.15)] flex items-center justify-center overflow-visible transition-all duration-500 ease-out group-hover:scale-110 group-hover:rotate-6 group-hover:shadow-[0_8px_30px_rgba(2,165,230,0.3)]">
              <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center">
                 <CloudIcon />
              </div>
              {/* Subtle outer rings */}
-             <div className="absolute inset-0 rounded-full border-4 border-[#02A5E608] pointer-events-none scale-110 group-hover:scale-125 transition-transform duration-700"></div>
+             <div className="absolute inset-0 rounded-full border-4 border-[#006FF608] pointer-events-none scale-110 group-hover:scale-125 transition-transform duration-700"></div>
           </div>
 
           {/* Main Card Body */}
-          <div className="h-full min-h-[160px] bg-white border border-[#02A5E633] rounded-2xl p-8 flex items-center shadow-sm transition-all duration-500 ease-out group-hover:shadow-[0_20px_50px_-12px_rgba(2,165,230,0.2)] group-hover:border-[#02A5E6] group-hover:-translate-y-2">
+          <div className="h-full min-h-[160px] bg-white border border-[#006FF633] rounded-2xl p-8 flex items-center shadow-sm transition-all duration-500 ease-out group-hover:shadow-[0_20px_50px_-12px_rgba(2,165,230,0.2)] group-hover:border-[#006FF6] group-hover:-translate-y-2">
             <p className="text-[#333] text-lg leading-relaxed font-medium transition-colors duration-300 group-hover:text-black">
               
               We collaborate with platform leaders and cloud  providers to deliver innovation at scale.
@@ -223,16 +223,16 @@ const NewHero: React.FC = () => {
               
         <div className="relative group cursor-default">
           {/* Circular Badge - Right Top */}
-          <div className="absolute -top-6 -right-6 z-20 w-16 h-16 bg-white rounded-full border border-[#02A5E61a] shadow-[0_4px_20px_rgba(2,165,230,0.15)] flex items-center justify-center transition-all duration-500 ease-out group-hover:scale-110 group-hover:-rotate-6 group-hover:shadow-[0_8px_30px_rgba(2,165,230,0.3)]">
+          <div className="absolute -top-6 -right-6 z-20 w-16 h-16 bg-white rounded-full border border-[#006FF61a] shadow-[0_4px_20px_rgba(2,165,230,0.15)] flex items-center justify-center transition-all duration-500 ease-out group-hover:scale-110 group-hover:-rotate-6 group-hover:shadow-[0_8px_30px_rgba(2,165,230,0.3)]">
              <div className="w-12 h-12 bg-white rounded-full flex items-center justify-center">
                 <StarIcon />
              </div>
              {/* Subtle outer rings */}
-             <div className="absolute inset-0 rounded-full border-4 border-[#02A5E608] pointer-events-none scale-110 group-hover:scale-125 transition-transform duration-700"></div>
+             <div className="absolute inset-0 rounded-full border-4 border-[#006FF608] pointer-events-none scale-110 group-hover:scale-125 transition-transform duration-700"></div>
           </div>
 
           {/* Main Card Body */}
-          <div className="h-full min-h-[160px] bg-white border border-[#02A5E633] rounded-2xl p-8 flex items-center shadow-sm transition-all duration-500 ease-out group-hover:shadow-[0_20px_50px_-12px_rgba(2,165,230,0.2)] group-hover:border-[#02A5E6] group-hover:-translate-y-2">
+          <div className="h-full min-h-[160px] bg-white border border-[#006FF633] rounded-2xl p-8 flex items-center shadow-sm transition-all duration-500 ease-out group-hover:shadow-[0_20px_50px_-12px_rgba(2,165,230,0.2)] group-hover:border-[#006FF6] group-hover:-translate-y-2">
             <p className="text-[#333] text-lg leading-relaxed font-medium transition-colors duration-300 group-hover:text-black">
  Our          
 ecosystem integrates best-in-class technologies across data, cloud, analytics and AI to build         
@@ -256,7 +256,7 @@ ecosystem integrates best-in-class technologies across data, cloud, analytics an
         style={{
           width: '70%',
           height: '100px',
-          backgroundImage: 'radial-gradient(#02A5E6 2px, transparent 2px)',
+          backgroundImage: 'radial-gradient(#006FF6 2px, transparent 2px)',
           backgroundSize: '30px 30px',
         }}
       />

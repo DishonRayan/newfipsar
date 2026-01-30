@@ -30,7 +30,7 @@ interface UseCaseData {
   imageUrl: string;
 }
 
-const PRIMARY_COLOR = '#02A5E6';
+const PRIMARY_COLOR = '#006FF6';
 // A lighter version of primary color for backgrounds (approx 10% opacity)
 const PRIMARY_COLOR_BG = 'rgba(2, 165, 230, 0.1)'; 
 
@@ -312,10 +312,10 @@ const LifeSciencesAI: React.FC = () => {
             AI Use Cases for Life Sciences
           </h2> */}
             <div className="flex justify-center mb-4">
-                <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#02A5E6]/5 border border-[#02A5E6]/20 text-[#02A5E6] text-xs font-bold tracking-widest uppercase shadow-sm shadow-blue-100 backdrop-blur-sm">
+                <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#006FF6]/5 border border-[#006FF6]/20 text-[#006FF6] text-xs font-bold tracking-widest uppercase shadow-sm shadow-blue-100 backdrop-blur-sm">
                 <span className="relative flex h-2 w-2">
-                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#02A5E6] opacity-75"></span>
-                    <span className="relative inline-flex rounded-full h-2 w-2 bg-[#02A5E6]"></span>
+                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#006FF6] opacity-75"></span>
+                    <span className="relative inline-flex rounded-full h-2 w-2 bg-[#006FF6]"></span>
                 </span>
                 AI Use Cases for Life Sciences
                 </div>

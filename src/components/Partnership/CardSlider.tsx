@@ -20,7 +20,7 @@ interface SliderItem {
 
 
 
-const PRIMARY_COLOR = "#02A5E6";
+const PRIMARY_COLOR = "#006FF6";
 const SLIDER_ITEMS: SliderItem[] = [
   { id: 1, text: "Scalable, secure  and enterprise-ready solutions", imageUrl:pone , category: "Scalability" },
   { id: 2, text: "Faster integrations with your existing systems", imageUrl: ptwo, category: "Integration" },
@@ -80,7 +80,7 @@ const CardSlider: React.FC = () => {
             <h2 className="text-4xl md:text-4xl font-serif font-black text-slate-900 tracking-tight relative z-10">
               Partner Benefits
             </h2>
-        <div className="w-16 h-1 bg-[#02A5E6] mx-auto rounded-full mt-4" />
+        <div className="w-16 h-1 bg-[#006FF6] mx-auto rounded-full mt-4" />
     </div>
       
       <div className="relative h-[300px] md:h-[400px] flex items-center justify-center overflow-hidden perspective-1000">

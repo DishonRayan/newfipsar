@@ -26,23 +26,23 @@ const BenefitItem: React.FC<BenefitItemProps> = ({ icon, bgIcon, title, descript
   return (
     <div className="group relative flex flex-col items-center justify-center text-center p-12 bg-white transition-all duration-500 hover:z-10 overflow-hidden">
       {/* Decorative Background SVG Image */}
-      <div className="absolute -bottom-6 -right-6 w-48 h-48 text-[#02A5E6]/[0.03] group-hover:text-[#02A5E6]/[0.08] transform rotate-[-15deg] group-hover:rotate-0 group-hover:scale-110 transition-all duration-700 ease-out pointer-events-none">
+      <div className="absolute -bottom-6 -right-6 w-48 h-48 text-[#006FF6]/[0.03] group-hover:text-[#006FF6]/[0.08] transform rotate-[-15deg] group-hover:rotate-0 group-hover:scale-110 transition-all duration-700 ease-out pointer-events-none">
         {bgIcon}
       </div>
 
       {/* Subtle hover background gradient */}
-      <div className="absolute inset-0 bg-gradient-to-br from-white via-white to-[#02A5E6]/[0.04] opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+      <div className="absolute inset-0 bg-gradient-to-br from-white via-white to-[#006FF6]/[0.04] opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
       
       {/* Icon Container */}
       <div className="relative mb-8 z-10">
-        <div className="w-20 h-20 flex items-center justify-center rounded-2xl bg-[#02A5E6]/[0.07] text-[#02A5E6] transform transition-all duration-500 group-hover:bg-[#02A5E6] group-hover:text-white group-hover:rotate-[12deg] group-hover:scale-110 shadow-sm group-hover:shadow-lg group-hover:shadow-[#02A5E6]/20">
+        <div className="w-20 h-20 flex items-center justify-center rounded-2xl bg-[#006FF6]/[0.07] text-[#006FF6] transform transition-all duration-500 group-hover:bg-[#006FF6] group-hover:text-white group-hover:rotate-[12deg] group-hover:scale-110 shadow-sm group-hover:shadow-lg group-hover:shadow-[#006FF6]/20">
           {icon}
         </div>
         {/* Decorative shadow element */}
-        <div className="absolute -bottom-2 -right-2 w-8 h-8 bg-[#02A5E6]/10 rounded-xl -z-10 group-hover:translate-x-3 group-hover:translate-y-3 transition-transform duration-500" />
+        <div className="absolute -bottom-2 -right-2 w-8 h-8 bg-[#006FF6]/10 rounded-xl -z-10 group-hover:translate-x-3 group-hover:translate-y-3 transition-transform duration-500" />
       </div>
 
-      <h3 className="relative z-10 text-[#1a4188] text-xl font-bold mb-4 tracking-tight group-hover:text-[#02A5E6] transition-colors duration-300">
+      <h3 className="relative z-10 text-[#1a4188] text-xl font-bold mb-4 tracking-tight group-hover:text-[#006FF6] transition-colors duration-300">
         {title}
       </h3>
       
@@ -60,16 +60,16 @@ const BenefitsSection: React.FC = () => {
       <div className="flex flex-col items-center text-center mb-16 space-y-8">
         {/* <div className="flex flex-col items-center space-y-4">
           <div className="flex items-center space-x-6">
-            <span className="h-[1px] w-12 bg-[#02A5E6]/30"></span>
-            <span className="text-[#02A5E6] font-bold tracking-[0.3em] text-xs uppercase">Our Commitment</span>
-            <span className="h-[1px] w-12 bg-[#02A5E6]/30"></span>
+            <span className="h-[1px] w-12 bg-[#006FF6]/30"></span>
+            <span className="text-[#006FF6] font-bold tracking-[0.3em] text-xs uppercase">Our Commitment</span>
+            <span className="h-[1px] w-12 bg-[#006FF6]/30"></span>
           </div>
           
           <div className="flex flex-col md:flex-row items-center justify-center gap-x-6 gap-y-2">
             <h1 className="text-[#1a4188] text-5xl md:text-8xl font-bold serif-font tracking-tight leading-none">
               Benefits
             </h1>
-            <span className="text-[#02A5E6] text-3xl md:text-5xl font-extralight italic serif-font">
+            <span className="text-[#006FF6] text-3xl md:text-5xl font-extralight italic serif-font">
               by Fipsar
             </span>
           </div>
@@ -87,7 +87,7 @@ const BenefitsSection: React.FC = () => {
              Benefits
             </h2>
             {/* Underline */}
-            <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 w-20 h-1 bg-[#02A5E6] rounded-full"></div>
+            <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 w-20 h-1 bg-[#006FF6] rounded-full"></div>
           </div>
           <p className="mt-6 text-lg text-slate-600 max-w-2xl font-light leading-relaxed">
             {/* Defining who we are and how we serve our community. */}

@@ -77,7 +77,7 @@ const StorySection: React.FC = () => {
         theme: {
           extend: {
             colors: {
-              fipsar: '#02A5E6',
+              fipsar: '#006FF6',
               'fipsar-light': '#E6F6FD',
               'fipsar-dark': '#017BB0'
             },
@@ -137,7 +137,7 @@ const StorySection: React.FC = () => {
         //   left: -2%;
         //   width: 104%;
         //   height: 35%;
-        //   background-color: #02A5E6;
+        //   background-color: #006FF6;
         //   opacity: 0.15;
         //   z-index: -1;
         //   border-radius: 4px;
@@ -148,7 +148,7 @@ const StorySection: React.FC = () => {
         
         {/* LEFT SECTION: Milestones Slider */}
         <div 
-          className="w-full lg:w-[42%] relative bg-[#02A5E6] rounded-[3rem] p-8 md:p-10 overflow-hidden flex flex-col h-[600px] transition-all duration-500 border-none shadow-none shrink-0"
+          className="w-full lg:w-[42%] relative bg-[#006FF6] rounded-[3rem] p-8 md:p-10 overflow-hidden flex flex-col h-[600px] transition-all duration-500 border-none shadow-none shrink-0"
           onMouseEnter={() => setIsHovered(true)}
           onMouseLeave={() => setIsHovered(false)}
         >
@@ -177,7 +177,7 @@ const StorySection: React.FC = () => {
                     className="w-full bg-white rounded-[2.5rem] p-6 flex gap-5 relative scale-100 opacity-100 border-none"
                     style={{ height: `${cardHeight}px` }}
                   >
-                    <div className="w-12 h-12 rounded-2xl flex items-center justify-center shrink-0 bg-[#02A5E6] text-white">
+                    <div className="w-12 h-12 rounded-2xl flex items-center justify-center shrink-0 bg-[#006FF6] text-white">
                       {React.cloneElement(m.icon as React.ReactElement<any>, { size: 24, strokeWidth: 2.5 })}
                     </div>
 
@@ -190,7 +190,7 @@ const StorySection: React.FC = () => {
                       </p>
                     </div>
 
-                    <div className="absolute top-6 right-8 text-[9px] font-black px-2 py-1 rounded-lg bg-[#E6F6FD] text-[#02A5E6]">
+                    <div className="absolute top-6 right-8 text-[9px] font-black px-2 py-1 rounded-lg bg-[#E6F6FD] text-[#006FF6]">
                       {m.year}
                     </div>
                   </div>
@@ -216,14 +216,14 @@ const StorySection: React.FC = () => {
           <div className="space-y-12">
             <div className="space-y-5">
               {/* <div className="flex items-center gap-3">
-                <div className="w-8 h-[2px] bg-[#02A5E6] rounded-full" />
-                <span className="text-[#02A5E6] font-extrabold text-[10px] tracking-[0.4em] uppercase">About Fipsar</span>
+                <div className="w-8 h-[2px] bg-[#006FF6] rounded-full" />
+                <span className="text-[#006FF6] font-extrabold text-[10px] tracking-[0.4em] uppercase">About Fipsar</span>
               </div> */}
 
-                <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#02A5E6]/5 border border-[#02A5E6]/20 text-[#02A5E6] text-xs font-bold tracking-widest uppercase shadow-sm shadow-blue-100 backdrop-blur-sm">
+                <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#006FF6]/5 border border-[#006FF6]/20 text-[#006FF6] text-xs font-bold tracking-widest uppercase shadow-sm shadow-blue-100 backdrop-blur-sm">
                     <span className="relative flex h-2 w-2">
-                        <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#02A5E6] opacity-75"></span>
-                        <span className="relative inline-flex rounded-full h-2 w-2 bg-[#02A5E6]"></span>
+                        <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#006FF6] opacity-75"></span>
+                        <span className="relative inline-flex rounded-full h-2 w-2 bg-[#006FF6]"></span>
                     </span>
                     About us
                 </div>
@@ -235,13 +235,13 @@ const StorySection: React.FC = () => {
             
             <div className="space-y-10 max-w-xl">
               <div className="relative">
-                <Quote className="absolute -left-12 -top-8 text-[#02A5E6]/10" size={56} strokeWidth={2.5} />
+                <Quote className="absolute -left-12 -top-8 text-[#006FF6]/10" size={56} strokeWidth={2.5} />
                 <p className="text-lg md:text-xl lg:text-xl text-gray-800 font-bold leading-snug tracking-tight">
-                  FIPSAR is an industry-focused consulting firm specializing in <span className="text-[#02A5E6]">data management, analytics</span> and <span className="text-[#02A5E6]">AI/ML solutions</span> for the life sciences and healthcare sectors.
+                  FIPSAR is an industry-focused consulting firm specializing in <span className="text-[#006FF6]">data management, analytics</span> and <span className="text-[#006FF6]">AI/ML solutions</span> for the life sciences and healthcare sectors.
                 </p>
               </div>
               
-              <div className="border-l-4 border-[#02A5E6] pl-8 py-2">
+              <div className="border-l-4 border-[#006FF6] pl-8 py-2">
                 <p className="text-sm md:text-base lg:text-lg text-gray-500 font-semibold leading-relaxed">
                   Founded in 2010 in New Jersey by <span className="text-gray-900 font-bold">Anto & Subhar J</span>, we now operate from Hillsborough, NJ, delivering world-class technology services from Chennai to global clients.
                 </p>

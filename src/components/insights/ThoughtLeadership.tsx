@@ -21,10 +21,10 @@ import insightfour from '../../assets/InsightsHero/ifour.png'
  * - Full width section background with light brand color.
  * - Centered content container (max-width: 1100px).
  * - Background image positioned at the bottom right.
- * - Color Palette: #02A5E6.
+ * - Color Palette: #006FF6.
  */
 const ThoughtLeadership: React.FC = () => {
-  const brandColor = "#02A5E6";
+  const brandColor = "#006FF6";
   // A very light version of the brand color for the section background
 //   const sectionBgColor = "rgba(2, 165, 230, 0.03)"; 
 
@@ -54,7 +54,7 @@ const ThoughtLeadership: React.FC = () => {
   const featured = articles[0];
   const sidebarItems = articles.slice(1);
 
-  // Custom SVG background using the brand color #02A5E6 for extra texture
+  // Custom SVG background using the brand color #006FF6 for extra texture
 //   const brandedBgSvg = `data:image/svg+xml,${encodeURIComponent(`
 //     <svg width="800" height="800" viewBox="0 0 800 800" fill="none" xmlns="http://www.w3.org/2000/svg">
 //       <circle cx="600" cy="200" r="300" fill="${brandColor}" fill-opacity="0.1"/>
@@ -96,10 +96,10 @@ const ThoughtLeadership: React.FC = () => {
         </div> */}
 
         <div className="">
-                <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#02A5E6]/5 border border-[#02A5E6]/20 text-[#02A5E6] text-xs font-bold tracking-widest uppercase shadow-sm shadow-blue-100 backdrop-blur-sm">
+                <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#006FF6]/5 border border-[#006FF6]/20 text-[#006FF6] text-xs font-bold tracking-widest uppercase shadow-sm shadow-blue-100 backdrop-blur-sm">
                     <span className="relative flex h-2 w-2">
-                        <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#02A5E6] opacity-75"></span>
-                        <span className="relative inline-flex rounded-full h-2 w-2 bg-[#02A5E6]"></span>
+                        <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#006FF6] opacity-75"></span>
+                        <span className="relative inline-flex rounded-full h-2 w-2 bg-[#006FF6]"></span>
                     </span>
                         Insights
                 </div>
@@ -130,7 +130,7 @@ const ThoughtLeadership: React.FC = () => {
               {/* Content Section */}
               <div className="p-5 sm:p-6 md:p-8 bg-white flex flex-col justify-center flex-grow relative">
                 <div className="flex justify-between items-start gap-4">
-                  <h2 className="text-lg sm:text-xl md:text-xl font-bold text-gray-900 leading-tight group-hover:text-[#02A5E6] transition-colors duration-300">
+                  <h2 className="text-lg sm:text-xl md:text-xl font-bold text-gray-900 leading-tight group-hover:text-[#006FF6] transition-colors duration-300">
                     {featured.title}
                   </h2>
                 </div>
@@ -158,7 +158,7 @@ const ThoughtLeadership: React.FC = () => {
 
                 {/* Text Card Container */}
                 <div className="flex-grow -ml-5 sm:-ml-6 md:-ml-8 pl-9 sm:pl-10 md:pl-14 pr-4 sm:pr-6 py-3 sm:py-4 bg-white rounded-2xl shadow-md border border-white flex items-center justify-between transition-all duration-500 ease-out group-hover:shadow-[0_10px_20px_-5px_rgba(0,0,0,0.08)] group-hover:translate-x-1 min-h-[60px] sm:min-h-[80px] md:min-h-[100px]">
-                  <h3 className="text-[11px] sm:text-xs md:text-sm lg:text-base font-bold text-gray-800 leading-snug group-hover:text-[#02A5E6] transition-colors duration-300 line-clamp-2 sm:line-clamp-3 pr-2">
+                  <h3 className="text-[11px] sm:text-xs md:text-sm lg:text-base font-bold text-gray-800 leading-snug group-hover:text-[#006FF6] transition-colors duration-300 line-clamp-2 sm:line-clamp-3 pr-2">
                     {item.title}
                   </h3>
                   <div 

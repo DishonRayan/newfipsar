@@ -53,18 +53,18 @@ const ValueCard: React.FC<CoreValue> = ({ title, description, Icon }) => {
                       border border-slate-100 
                       shadow-[0_10px_40px_-10px_rgba(0,0,0,0.05)]
                       hover:shadow-[0_25px_60px_-12px_rgba(2,165,230,0.2)]
-                      hover:border-[#02A5E6]/20
+                      hover:border-[#006FF6]/20
                       transition-all duration-500 ease-out 
                       group-hover:-translate-y-2">
 
         {/* --- Decorative Corner Accent (Geometric Ripple) --- */}
         <div className="absolute -top-8 -right-8 w-40 h-40 pointer-events-none select-none">
             {/* Background Glow */}
-            <div className="absolute inset-0 bg-[#02A5E6]/5 rounded-full blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
+            <div className="absolute inset-0 bg-[#006FF6]/5 rounded-full blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
             
             {/* Concentric Arcs SVG */}
             <svg 
-              className="w-full h-full text-[#02A5E6] transition-transform duration-700 ease-out group-hover:scale-110 group-hover:rotate-6"
+              className="w-full h-full text-[#006FF6] transition-transform duration-700 ease-out group-hover:scale-110 group-hover:rotate-6"
               viewBox="0 0 100 100" 
               fill="none" 
               stroke="currentColor"
@@ -85,9 +85,9 @@ const ValueCard: React.FC<CoreValue> = ({ title, description, Icon }) => {
           
           <div className="mb-6">
              {/* Icon Container */}
-             <div className="inline-flex items-center justify-center w-14 h-14 rounded-full bg-slate-50 text-[#02A5E6] 
+             <div className="inline-flex items-center justify-center w-14 h-14 rounded-full bg-slate-50 text-[#006FF6] 
                             ring-1 ring-slate-100
-                            group-hover:bg-[#02A5E6] group-hover:text-white group-hover:ring-[#02A5E6]/30 
+                            group-hover:bg-[#006FF6] group-hover:text-white group-hover:ring-[#006FF6]/30 
                             group-hover:shadow-[0_8px_20px_-4px_rgba(2,165,230,0.4)]
                             transition-all duration-500 ease-out">
                 <Icon size={26} strokeWidth={1.5} className="group-hover:scale-110 transition-transform duration-500" />
@@ -95,7 +95,7 @@ const ValueCard: React.FC<CoreValue> = ({ title, description, Icon }) => {
           </div>
 
           {/* Typography */}
-          <h3 className="text-2xl font-serif font-bold text-slate-900 mb-3 tracking-tight group-hover:text-[#02A5E6] transition-colors duration-300">
+          <h3 className="text-2xl font-serif font-bold text-slate-900 mb-3 tracking-tight group-hover:text-[#006FF6] transition-colors duration-300">
             {title}
           </h3>
           
@@ -105,7 +105,7 @@ const ValueCard: React.FC<CoreValue> = ({ title, description, Icon }) => {
 
           {/* Bottom Accent Line */}
           <div className="mt-auto pt-6">
-            <div className="h-1 w-10 bg-slate-100 rounded-full group-hover:w-full group-hover:bg-[#02A5E6]/20 transition-all duration-700 ease-out origin-left" />
+            <div className="h-1 w-10 bg-slate-100 rounded-full group-hover:w-full group-hover:bg-[#006FF6]/20 transition-all duration-700 ease-out origin-left" />
           </div>
 
         </div>
@@ -120,8 +120,8 @@ const CoreValuesSection: React.FC = () => {
     <section className="bg-slate-50 py-20 px-4 sm:px-6 lg:px-8 relative overflow-hidden min-h-screen flex flex-col justify-center">
       {/* Background Decor */}
       <div className="absolute inset-0 pointer-events-none">
-          <div className="absolute top-0 left-1/4 w-[500px] h-[500px] bg-[#02A5E6]/5 rounded-full blur-[100px] -translate-y-1/2" />
-          <div className="absolute bottom-0 right-1/4 w-[400px] h-[400px] bg-[#02A5E6]/5 rounded-full blur-[80px] translate-y-1/3" />
+          <div className="absolute top-0 left-1/4 w-[500px] h-[500px] bg-[#006FF6]/5 rounded-full blur-[100px] -translate-y-1/2" />
+          <div className="absolute bottom-0 right-1/4 w-[400px] h-[400px] bg-[#006FF6]/5 rounded-full blur-[80px] translate-y-1/3" />
       </div>
 
       <div className="max-w-6xl mx-auto w-full relative z-10">
@@ -132,7 +132,7 @@ const CoreValuesSection: React.FC = () => {
               Our Core Values
             </h2>
             {/* Underline */}
-            <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 w-20 h-1 bg-[#02A5E6] rounded-full"></div>
+            <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 w-20 h-1 bg-[#006FF6] rounded-full"></div>
           </div>
           <p className="mt-6 text-lg text-slate-600 max-w-2xl font-light leading-relaxed">
             Defining who we are and how we serve our community.

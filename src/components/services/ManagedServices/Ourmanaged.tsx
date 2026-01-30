@@ -2,7 +2,7 @@ import React from 'react';
 import { Activity, Zap, ShieldCheck, TrendingUp, ArrowRight } from 'lucide-react';
 
 // Configuration
-const PRIMARY_COLOR = '#02A5E6';
+const PRIMARY_COLOR = '#006FF6';
 
 const Ourmanaged: React.FC = () => {
   const features = [
@@ -136,7 +136,7 @@ const FeatureCard = ({ feature, index }: { feature: any, index: number }) => {
           <feature.icon 
             size={24} 
             strokeWidth={1.5}
-            className="text-slate-400 transition-colors duration-500 group-hover:text-[#02A5E6]" 
+            className="text-slate-400 transition-colors duration-500 group-hover:text-[#006FF6]" 
           />
         </div>
 
@@ -147,15 +147,15 @@ const FeatureCard = ({ feature, index }: { feature: any, index: number }) => {
 
       {/* Card Content */}
       <div className="relative z-10">
-        <h3 className="text-lg font-bold text-slate-800 leading-snug mb-2 group-hover:text-[#02A5E6] transition-colors duration-300">
+        <h3 className="text-lg font-bold text-slate-800 leading-snug mb-2 group-hover:text-[#006FF6] transition-colors duration-300">
           {feature.title}
         </h3>
         
         {/* Animated Reveal Action */}
         {/* <div className="h-0 overflow-hidden group-hover:h-5 transition-all duration-500 ease-out">
             <div className="flex items-center gap-2 transform translate-y-4 group-hover:translate-y-0 transition-transform duration-500">
-                <div className="h-[1.5px] w-4 bg-[#02A5E6]"></div>
-                <span className="text-[10px] font-bold tracking-widest text-[#02A5E6] uppercase">Explore</span>
+                <div className="h-[1.5px] w-4 bg-[#006FF6]"></div>
+                <span className="text-[10px] font-bold tracking-widest text-[#006FF6] uppercase">Explore</span>
             </div>
         </div> */}
       </div>

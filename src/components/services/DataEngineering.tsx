@@ -50,7 +50,7 @@ export interface SliderProps {
 
 
 
-const BRAND_COLOR = '#02A5E6';
+const BRAND_COLOR = '#006FF6';
 
 interface ValueProp {
   id: number;
@@ -481,7 +481,7 @@ const TechSlider: React.FC<SliderProps> = ({ items = DEFAULT_ITEMS, speed =45 })
   const displayItems = [...items, ...items, ...items, ...items];
 
   return (
-    <section className="w-full py-10 overflow-hidden select-none bg-[#02A5E6]">
+    <section className="w-full py-10 overflow-hidden select-none bg-[#006FF6]">
       {/* Inject styles locally so the component works standalone without external CSS */}
       <style>{`
         @keyframes tech-slider-scroll {
@@ -505,8 +505,8 @@ const TechSlider: React.FC<SliderProps> = ({ items = DEFAULT_ITEMS, speed =45 })
 
       <div className="relative w-full group">
         {/* Gradient Masks for smooth fade on edges */}
-        <div className="absolute left-0 top-0 bottom-0 w-20 z-10 bg-gradient-to-r from-[#02A5E6] to-transparent pointer-events-none"></div>
-        <div className="absolute right-0 top-0 bottom-0 w-20 z-10 bg-gradient-to-l from-[#02A5E6] to-transparent pointer-events-none"></div>
+        <div className="absolute left-0 top-0 bottom-0 w-20 z-10 bg-gradient-to-r from-[#006FF6] to-transparent pointer-events-none"></div>
+        <div className="absolute right-0 top-0 bottom-0 w-20 z-10 bg-gradient-to-l from-[#006FF6] to-transparent pointer-events-none"></div>
 
         <div 
           className="flex overflow-hidden pause-on-hover"
@@ -519,7 +519,7 @@ const TechSlider: React.FC<SliderProps> = ({ items = DEFAULT_ITEMS, speed =45 })
                 className="flex-shrink-0 mx-6 md:mx-8 w-64 group/card cursor-default"
               >
                 <div className="flex flex-col items-center justify-center p-6 rounded-2xl bg-white/10 border border-white/20 backdrop-blur-sm transition-all duration-300 hover:bg-white/20 hover:scale-105 hover:shadow-xl h-full">
-                  <div className="mb-4 p-4 bg-white/20 rounded-full text-white group-hover/card:bg-white group-hover/card:text-[#02A5E6] transition-colors duration-300">
+                  <div className="mb-4 p-4 bg-white/20 rounded-full text-white group-hover/card:bg-white group-hover/card:text-[#006FF6] transition-colors duration-300">
                     {item.icon ? (
                       <img
                         src={item.icon}
@@ -594,14 +594,14 @@ export const DataEngineering: React.FC<SliderProps> = () => {
             <div className="order-1 lg:order-1">
                 <div className="flex items-center gap-2 mb-6">
                 {/* <span className="w-8 h-[2px] bg-blue-600"></span> */}
-                {/* <span className="text-sm font-bold tracking-widest text-[#02A5E6] uppercase">
+                {/* <span className="text-sm font-bold tracking-widest text-[#006FF6] uppercase">
                     Data Engineering
                 </span> */}
 
-                                <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#02A5E6]/5 border border-[#02A5E6]/20 text-[#02A5E6] text-xs font-bold tracking-widest uppercase shadow-sm shadow-blue-100 backdrop-blur-sm">
+                                <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#006FF6]/5 border border-[#006FF6]/20 text-[#006FF6] text-xs font-bold tracking-widest uppercase shadow-sm shadow-blue-100 backdrop-blur-sm">
                     <span className="relative flex h-2 w-2">
-                        <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#02A5E6] opacity-75"></span>
-                        <span className="relative inline-flex rounded-full h-2 w-2 bg-[#02A5E6]"></span>
+                        <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#006FF6] opacity-75"></span>
+                        <span className="relative inline-flex rounded-full h-2 w-2 bg-[#006FF6]"></span>
                     </span>
                     Data Engineering
                     </div>
@@ -663,12 +663,12 @@ export const DataEngineering: React.FC<SliderProps> = () => {
             </h2> */}
 
             
-       <div className="relative inline-block">
+          <div className="relative inline-block">
             <h2 className="text-4xl md:text-4xl  font-black text-slate-900 tracking-tight relative z-10">
              What we Deliver
             </h2>
             {/* Underline */}
-            <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 w-20 h-1 bg-[#02A5E6] rounded-full"></div>
+            <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 w-20 h-1 bg-[#006FF6] rounded-full"></div>
           </div>
             {/* <p className="text-slate-500 max-w-2xl mx-auto text-lg leading-relaxed">
               End-to-end AI solutions designed to transform your data into actionable intelligence.
@@ -709,7 +709,7 @@ export const DataEngineering: React.FC<SliderProps> = () => {
            Business Value
             </h2>
             {/* Underline */}
-            <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 w-20 h-1 bg-[#02A5E6] rounded-full"></div>
+            <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 w-20 h-1 bg-[#006FF6] rounded-full"></div>
           </div>
              <div className="h-1.5 w-full bg-[${BRAND_COLOR}] opacity-20 mt-1 rounded-full transform -skew-x-12" />
           </motion.div>

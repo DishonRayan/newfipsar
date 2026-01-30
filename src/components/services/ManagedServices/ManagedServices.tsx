@@ -2,7 +2,7 @@
 import { DeliverablesScrollSpy } from './DeliverablesScrollSpy'
 import Ourmanaged from './Ourmanaged'
 import { ServicePricingTable } from './ServicePricingTable'
-import heroSec from '../../../assets/ServicesHero/MANAGEDSERVICES.png'
+import heroSec from '../../../assets/ServicesHero/digihero.jpg'
 import ManagedServicesModel from './ManagedServicesModel'
 
 const ManagedServices = () => {
@@ -33,13 +33,13 @@ const ManagedServices = () => {
           <div className="order-1 lg:order-1">
             <div className="flex items-center gap-2 mb-6">
               {/* <span className="w-8 h-[2px] bg-blue-600"></span> */}
-              {/* <span className="text-sm font-bold tracking-widest text-[#02A5E6] uppercase">
+              {/* <span className="text-sm font-bold tracking-widest text-[#006FF6] uppercase">
                 Managed Service
               </span> */}
-                            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#02A5E6]/5 border border-[#02A5E6]/20 text-[#02A5E6] text-xs font-bold tracking-widest uppercase shadow-sm shadow-blue-100 backdrop-blur-sm">
+                            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#006FF6]/5 border border-[#006FF6]/20 text-[#006FF6] text-xs font-bold tracking-widest uppercase shadow-sm shadow-blue-100 backdrop-blur-sm">
                 <span className="relative flex h-2 w-2">
-                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#02A5E6] opacity-75"></span>
-                    <span className="relative inline-flex rounded-full h-2 w-2 bg-[#02A5E6]"></span>
+                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#006FF6] opacity-75"></span>
+                    <span className="relative inline-flex rounded-full h-2 w-2 bg-[#006FF6]"></span>
                 </span>
                Data Platform Managed Service
                 </div>
@@ -54,9 +54,9 @@ const ManagedServices = () => {
             <h2 className="text-3xl md:text-4xl lg:text-4xl font-bold  mb-6 leading-tight">
               Reliable End-to-End
  <br className="hidden md:block"/>
-              {/* <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 to-purple-600"> */}
+              <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#02A5E6] via-[#0188F0] to-[#006FF6]">
               Data Platform Operations
-              {/* </span> */}
+              </span>
             </h2>
             
             <p className="text-lg font-600 mb-8 leading-relaxed">

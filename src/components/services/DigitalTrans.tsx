@@ -38,7 +38,7 @@ export interface SliderProps {
 
 
 
-const BRAND_COLOR = '#02A5E6';
+const BRAND_COLOR = '#006FF6';
 
 interface ValueProp {
   id: number;
@@ -498,13 +498,13 @@ export const DigitalTrans: React.FC<SliderProps> = () => {
           <div className="order-1 lg:order-1">
             <div className="flex items-center gap-2 mb-6">
               {/* <span className="w-8 h-[2px] bg-blue-600"></span> */}
-              {/* <span className="text-sm font-bold tracking-widest text-[#02A5E6] uppercase">
+              {/* <span className="text-sm font-bold tracking-widest text-[#006FF6] uppercase">
                 Digital Transformation
               </span> */}
-                            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#02A5E6]/5 border border-[#02A5E6]/20 text-[#02A5E6] text-xs font-bold tracking-widest uppercase shadow-sm shadow-blue-100 backdrop-blur-sm">
+                            <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-[#006FF6]/5 border border-[#006FF6]/20 text-[#006FF6] text-xs font-bold tracking-widest uppercase shadow-sm shadow-blue-100 backdrop-blur-sm">
                 <span className="relative flex h-2 w-2">
-                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#02A5E6] opacity-75"></span>
-                    <span className="relative inline-flex rounded-full h-2 w-2 bg-[#02A5E6]"></span>
+                    <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[#006FF6] opacity-75"></span>
+                    <span className="relative inline-flex rounded-full h-2 w-2 bg-[#006FF6]"></span>
                 </span>
                    Digital Transformation
                 </div>
@@ -574,7 +574,7 @@ export const DigitalTrans: React.FC<SliderProps> = () => {
              What we Deliver
             </h2>
             {/* Underline */}
-            <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 w-20 h-1 bg-[#02A5E6] rounded-full"></div>
+            <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 w-20 h-1 bg-[#006FF6] rounded-full"></div>
           </div>
             {/* <p className="text-slate-500 max-w-2xl mx-auto text-lg leading-relaxed">
               End-to-end AI solutions designed to transform your data into actionable intelligence.
@@ -615,7 +615,7 @@ export const DigitalTrans: React.FC<SliderProps> = () => {
            Business Value
             </h2>
             {/* Underline */}
-            <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 w-20 h-1 bg-[#02A5E6] rounded-full"></div>
+            <div className="absolute -bottom-4 left-1/2 -translate-x-1/2 w-20 h-1 bg-[#006FF6] rounded-full"></div>
           </div>
              <div className="h-1.5 w-full bg-[${BRAND_COLOR}] opacity-20 mt-1 rounded-full transform -skew-x-12" />
           </motion.div>

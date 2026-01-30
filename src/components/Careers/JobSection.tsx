@@ -3,7 +3,7 @@ import React from 'react';
 
 const JobSection: React.FC = () => {
   // Brand Colors
-  const primary = '#02A5E6';
+  const primary = '#006FF6';
   const primaryDark = '#018bc2';
   const primaryLight = '#e6f6fd';
 

@@ -10,7 +10,7 @@ import {
 
 
 // Brand color constant
-const BRAND_COLOR = '#02A5E6';
+const BRAND_COLOR = '#006FF6';
 
 interface IconProps {
   className?: string;

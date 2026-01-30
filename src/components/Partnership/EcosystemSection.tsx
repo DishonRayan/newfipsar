@@ -41,7 +41,7 @@ const EcosystemSection: React.FC = () => {
   const scrollingItems = [...techItems, ...techItems, ...techItems];
 
   return (
-    <section className=" relative w-full overflow-hidden bg-[#02A5E6] flex items-center justify-center py-16 px-4 md:px-10 lg:px-24 mt-14">
+    <section className=" relative w-full overflow-hidden bg-[#006FF6] flex items-center justify-center py-16 px-4 md:px-10 lg:px-24 mt-14">
       
       {/* --- BACKGROUND ELEMENTS --- */}
       <div className="absolute inset-0 z-0 pointer-events-none">
@@ -108,16 +108,16 @@ const EcosystemSection: React.FC = () => {
             <div className="relative bg-white/95 backdrop-blur-md rounded-[2.5rem] p-8 md:p-10 shadow-[0_30px_100px_rgba(0,0,0,0.15)] max-w-lg border border-white/60">
               
               <div className="flex items-start justify-between mb-6">
-                <h2 className="serif-title text-2xl md:text-3xl lg:text-4xl text-[#02A5E6] font-bold leading-tight">
+                <h2 className="serif-title text-2xl md:text-3xl lg:text-4xl text-[#006FF6] font-bold leading-tight">
                   Our Technology <br />
                   <span className="text-[#1560CE] font-semibold">Ecosystem</span>
                 </h2>
-                <div className="bg-[#02A5E6]/10 p-4 rounded-2xl shadow-sm border border-[#02A5E6]/5">
-                  <RefreshCw className="w-8 h-8 text-[#02A5E6] animate-spin-slow" style={{ animationDuration: '10s' }} />
+                <div className="bg-[#006FF6]/10 p-4 rounded-2xl shadow-sm border border-[#006FF6]/5">
+                  <RefreshCw className="w-8 h-8 text-[#006FF6] animate-spin-slow" style={{ animationDuration: '10s' }} />
                 </div>
               </div>
 
-              <div className="h-[2px] w-20 bg-gradient-to-r from-[#02A5E6] to-transparent mb-6" />
+              <div className="h-[2px] w-20 bg-gradient-to-r from-[#006FF6] to-transparent mb-6" />
 
               <p className="text-gray-500 text-sm md:text-base leading-relaxed font-medium">
                 Our partnerships span cloud infrastructure, data engineering, analytics, enterprise applications and Life Sciences platforms allowing us to build scalable, secure and compliant solutions across the clinical, regulatory, safety and medical value chain.
@@ -144,7 +144,7 @@ const EcosystemSection: React.FC = () => {
                 </div>
                 
                 <div className="flex flex-col">
-                  <span className="text-lg text-[#02A5E6] font-normal tracking-tight">
+                  <span className="text-lg text-[#006FF6] font-normal tracking-tight">
                     {item.name}
                   </span>
                 </div>
@@ -152,8 +152,8 @@ const EcosystemSection: React.FC = () => {
             ))}
           </div>
 
-          <div className="absolute top-0 left-0 w-full h-12 bg-gradient-to-b from-[#02A5E6] to-transparent z-20" />
-          <div className="absolute bottom-0 left-0 w-full h-12 bg-gradient-to-t from-[#02A5E6] to-transparent z-20" />
+          <div className="absolute top-0 left-0 w-full h-12 bg-gradient-to-b from-[#006FF6] to-transparent z-20" />
+          <div className="absolute bottom-0 left-0 w-full h-12 bg-gradient-to-t from-[#006FF6] to-transparent z-20" />
         </div>
       </div>
 
