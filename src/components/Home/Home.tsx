@@ -17,6 +17,8 @@ import { OvalWhatweSolve } from './OvalWhatweSolve'
 import LittleService from './LittleService'
 import AboutFipsar from './AboutFipsar'
 import HowweWork from './HowweWork'
+import TrustCredibility from './TrustCredibility'
+import Whowesupport from './Whowesupport'
 
 const Home = () => {
   return (
@@ -33,9 +35,13 @@ const Home = () => {
 
       {/* <Hero/> */}
       {/* <NewHeroSection/>  */}
-      <Newwhoweare/>
+      {/* <Newwhoweare/> */}
+      {/* <Whowesupport/> */}
+      <TrustCredibility/>
       <AboutFipsar/>
       <OvalWhatweSolve/>
+      <LittleService/>
+      <HowweWork/>
    {/* <NewwhyChoose/> */}
    <ARWhyChoose/>
       {/* <ARWhatwesolve/> */}
@@ -46,8 +52,6 @@ const Home = () => {
       {/* <NewwhyChoose/> */}
       {/* <ResultsSection/>
       <NewResultyou/> */}
- <LittleService/>
- <HowweWork/>
    <ARResult/>
       <CtaSection/> 
 

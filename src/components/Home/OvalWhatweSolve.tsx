@@ -121,7 +121,7 @@ export const OvalWhatweSolve: React.FC = () => {
   }, []);
 
   return (
-    <section className={`relative w-full h-auto bg-white overflow-hidden flex flex-col items-center justify-center py-12 md:py-20 select-none font-['Inter'] transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}>
+    <section className={`relative w-full h-auto bg-[#F5F5F5] overflow-hidden flex flex-col items-center justify-center py-12 md:py-20 select-none font-['Inter'] transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}>
       
       {/* BACKGROUND ELEMENTS */}
       <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden bg-[#FBFDFF]">

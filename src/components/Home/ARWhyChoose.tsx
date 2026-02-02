@@ -26,7 +26,7 @@ interface FeatureItem {
  * Translated by 60% on both axes for partial visibility.
  */
 const GeometricPattern = () => (
-  <div className="absolute bottom-0 right-[10px] w-[230px] h-[230px] pointer-events-none transition-all duration-1000 group-hover:scale-110 z-0 select-none translate-x-[60%] translate-y-[60%]">
+  <div className="absolute bottom-0 right-[0px] w-[230px] h-[230px] pointer-events-none transition-all duration-1000 group-hover:scale-110 z-0 select-none translate-x-[60%] translate-y-[60%]">
     <img 
       src={cardbg}
       // src="https://framerusercontent.com/images/UWWLOnjuQ1PeZXHIyBz3JINowSU.png?scale-down-to=512&width=1040&height=1040"
@@ -46,7 +46,7 @@ const GeometricPattern = () => (
 const FeatureCard: React.FC<{ feature: FeatureItem; index: number }> = ({ feature, index }) => {
   return (
     <div 
-      className="sticky w-full bg-[#FFFFFF] rounded-[32px] p-8 md:p-10 mb-6 flex flex-col md:flex-row items-start gap-8 transition-all duration-500 border border-gray-100 group hover:border-[#006FF6]/20 hover:shadow-2xl hover:shadow-blue-500/5 hover:-translate-y-1.5 cursor-pointer shadow-sm overflow-hidden"
+      className="sticky w-full bg-[#FFFFFF] rounded-[32px] p-8 md:p-6 mb-6 flex flex-col md:flex-row items-center gap-8 transition-all duration-500 border border-gray-100 group hover:border-[#006FF6]/20 hover:shadow-2xl hover:shadow-blue-500/5 hover:-translate-y-1.5 cursor-pointer shadow-sm overflow-hidden"
       style={{ 
         top: `${100 + (index * 20)}px`, // Stacking logic tightened
         zIndex: (index + 1) * 10,
@@ -59,12 +59,12 @@ const FeatureCard: React.FC<{ feature: FeatureItem; index: number }> = ({ featur
         </div>
       </div>
       <div className="relative z-10 flex-grow">
-        <h3 className="text-xl md:text-2xl font-bold text-[#000000] leading-tight mb-2 transition-colors duration-500 group-hover:text-[#006FF6]">
+        <h3 className="text-xl md:text-xl font-medium text-[#000000] leading-tight mb-2 transition-colors duration-500 group-hover:text-[#006FF6]">
           {feature.title}
         </h3>
-        <p className="text-md md:text-lg text-[#000000] leading-relaxed font-normal opacity-70 transition-opacity duration-500 group-hover:opacity-100 pr-4 lg:pr-24">
+        {/* <p className="text-md md:text-lg text-[#000000] leading-relaxed font-normal opacity-70 transition-opacity duration-500 group-hover:opacity-100 pr-4 lg:pr-24">
           {feature.description}
-        </p>
+        </p> */}
       </div>
     </div>
   );
@@ -77,46 +77,46 @@ const ARWhyChoose: React.FC = () => {
   const features: FeatureItem[] = [
     {
       id: 'support',
-      title: 'Dedicated Support',
+      title: 'Life sciences-first expertise',
       description: '24/7 dedicated support from certified experts.',
       icon: <Headset size={32} strokeWidth={1.5} />,
     },
     {
       id: 'slas',
-      title: 'Fast SLAs',
+      title: 'AI-driven modernization',
       description: 'Fast SLAs with guaranteed response and resolution times.',
       icon: <Zap size={32} strokeWidth={1.5} />,
     },
     {
       id: 'savings',
-      title: 'Cost Savings',
+      title: 'Compliance-ready delivery',
       description: 'Significant cost savings compared to managing internal IT.',
       icon: <PiggyBank size={32} strokeWidth={1.5} />,
     },
     {
       id: 'security',
-      title: 'Security & Compliance',
+      title: 'Predictable pricing and SLAs',
       description: 'Security and compliance first —  supporting HIPAA, GDPR, SOC 2 and GxP-aligned data platforms for regulated life sciences organizations.',
       icon: <ShieldCheck size={32} strokeWidth={1.5} />,
     },
     {
       id: 'industry',
-      title: 'Industry Expertise',
+      title: 'Global delivery with accountability',
       description: 'Industry-specific expertise that understands your operational needs.',
       icon: <Building2 size={32} strokeWidth={1.5} />,
     },
     {
       id: 'scalable',
-      title: 'Scalable Services',
+      title: 'Long-term, client-first partnerships',
       description: 'Scalable services that grow as your business evolves.',
       icon: <TrendingUp size={32} strokeWidth={1.5} />,
     },
-    {
-      id: 'monitoring',
-      title: 'Proactive Monitoring',
-      description: 'Proactive monitoring to prevent issues before they impact operations.',
-      icon: <Activity size={32} strokeWidth={1.5} />,
-    },
+    // {
+    //   id: 'monitoring',
+    //   title: 'Proactive Monitoring',
+    //   description: 'Proactive monitoring to prevent issues before they impact operations.',
+    //   icon: <Activity size={32} strokeWidth={1.5} />,
+    // },
   ];
 
   return (
@@ -129,7 +129,7 @@ const ARWhyChoose: React.FC = () => {
           <div className="lg:col-span-5 lg:sticky lg:top-24 h-fit mb-8 lg:mb-0">
             <div className="space-y-6">
               <div className="space-y-2">
-                {/* <p className="text-[#006FF6] font-bold tracking-[0.2em] uppercase text-xs md:text-sm">The IT Standard</p> */}
+
                 <h2 className="text-[#006FF6] text-5xl md:text-5xl font-extrabold tracking-tight leading-[1.1]">
                   Why Choose Us?
                 </h2>
@@ -138,13 +138,14 @@ const ARWhyChoose: React.FC = () => {
                 Say goodbye to data downtime, fragmented analytics and compliance risk. We deliver fully managed data, analytics and AI platforms built for regulated life sciences environments.
               </p>
             </div>
+            
           </div>
 
           {/* Right Cards Content */}
           <div className="lg:col-span-7 flex flex-col pb-12">
             <div className="mb-8 text-center">
               <h3 className="text-[#006FF6] text-3xl md:text-4xl font-bold tracking-tight">
-                What Makes Us Different
+                Why Life Sciences Leaders Choose Us
               </h3>
             </div>
             
