@@ -175,7 +175,7 @@ const ARResult: React.FC = () => {
   const elemtnbg = elembg;
 
   return (
-    <section className={`bg-[#F5F5F5] min-h-screen py-16 px-4 md:px-8 lg:px-16 relative overflow-hidden selection:bg-[#006FF6]/20 transition-opacity duration-1000 ${isVisible ? 'opacity-100' : 'opacity-0'}`}>
+    <section className={`bg-[#FFFF] min-h-screen py-16 px-4 md:px-8 lg:px-16 relative overflow-hidden selection:bg-[#006FF6]/20 transition-opacity duration-1000 ${isVisible ? 'opacity-100' : 'opacity-0'}`}>
       
    
 
@@ -213,7 +213,7 @@ const ARResult: React.FC = () => {
             isSplit={true}
             delay={500}
             title="Reduce IT Downtime"
-            description="Reduce IT downtime by up to 60% with proactive monitoring and end-to-end managed services."
+            description="Reduce IT and data platform downtime by up to 60%"
             footerLink="Explore Solutions"
             icon={<Activity size={28} strokeWidth={2} />}
           >
@@ -244,7 +244,7 @@ const ARResult: React.FC = () => {
             className="md:col-span-2"
             delay={700}
             title="Lower IT Spend"
-            description="Lower IT spend with predictable, fixed monthly pricing."
+            description="Lower IT spend with predictable, fixed pricing"
             icon={<TrendingDown size={28} strokeWidth={2} />}
           >
             <div className="mt-2 w-full group/bar">
@@ -273,7 +273,7 @@ const ARResult: React.FC = () => {
             className="md:col-span-2"
             delay={900}
             title="Protect Revenue"
-            description="Protect revenue and productivity with rapid SLA based support for critical systems."
+            description="Protect revenue with rapid SLA-based support"
             icon={<Coins size={28} strokeWidth={2} />}
             // footerLink="View SLAs"
           />
@@ -283,7 +283,7 @@ const ARResult: React.FC = () => {
             className="md:col-span-2"
             delay={1100}
             title="Enhanced Security"
-            description="Improve your security posture with continuous threat detection and compliance-ready processes."
+            description="Strengthen security and compliance posture"
             icon={<ShieldCheck size={28} strokeWidth={2} />}
             // footerLink="Security Audit"
           />
@@ -293,7 +293,7 @@ const ARResult: React.FC = () => {
             className="md:col-span-2"
             delay={1300}
             title="Boost Productivity"
-            description="Boost internal productivity by freeing your team from day-to-day tech issues."
+            description="Increase productivity by freeing teams from day-to-day tech issues"
             icon={<Rocket size={28} strokeWidth={2} />}
             // footerLink="Efficiency Gains"
           />

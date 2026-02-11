@@ -1,7 +1,7 @@
 
 import React from 'react';
 import { ArrowRight } from 'lucide-react';
-
+import heroimg from '../../assets/abtfipsarimg.png'
 /**
  * SustainabilitySection Component (Fipsar Edition)
  * 
@@ -12,7 +12,7 @@ import { ArrowRight } from 'lucide-react';
  */
 const AboutFipsar: React.FC = () => {
   return (
-    <section className="relative w-full bg-[#FFFFFF] overflow-hidden">
+    <section className="relative w-full bg-[#F5F5F5] overflow-hidden">
       {/* Reduced min-height from 600/700px to 450/550px */}
       <div className="grid grid-cols-1 lg:grid-cols-2 lg:min-h-[450px] xl:min-h-[550px]">
         
@@ -33,11 +33,19 @@ const AboutFipsar: React.FC = () => {
             
             {/* Body Text - Refined color and spacing */}
             <div className="space-y-4 mb-8 max-w-lg">
-              <p className="text-base md:text-lg text-gray-500 font-normal leading-relaxed">
-                Fipsar is a life sciences-focused consulting firm specializing in data engineering, analytics, and AI/ML solutions.
+              <p className="text-base md:text-lg text-[#000000] font-normal leading-relaxed">
+                Fipsar is a life sciences consulting firm focused on data engineering, analytics, and AI/ML solutions.
               </p>
-              <p className="text-base md:text-lg text-gray-500 font-normal leading-relaxed">
-                We help enterprises modernize platforms, automate compliance, and unlock trusted insights across clinical, commercial, and enterprise operations.
+              <p className="text-base md:text-lg text-[#000000] font-normal leading-relaxed">
+                We help pharma and biotech teams modernize platforms, automate compliance, and turn data into trusted insights across clinical, commercial, and enterprise operations.
+              </p>
+              <p className="text-base md:text-lg text-[#000000] font-normal leading-relaxed">
+                
+                From strategy to delivery, we support organizations with analytics, Salesforce solutions, data platforms, and AI-driven automation to drive better outcomes.
+              </p>
+              <p className="text-base md:text-lg text-[#000000] font-normal leading-relaxed">
+                
+                Let’s transform data into <b className='text-[#006FF6]'>impact</b> .
               </p>
             </div>
             
@@ -59,7 +67,7 @@ const AboutFipsar: React.FC = () => {
         <div className="relative min-h-[300px] lg:h-auto overflow-hidden bg-gray-900">
           {/* Microscopic Cell Image */}
           <img 
-            src="https://images.unsplash.com/photo-1576086213369-97a306d36557?auto=format&fit=crop&q=80&w=1600" 
+            src={heroimg} 
             alt="Life Sciences Microscopic Visualization" 
             className="absolute inset-0 w-full h-full object-cover object-center transform hover:scale-105 transition-transform duration-[6000ms] ease-out opacity-80"
           />

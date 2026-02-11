@@ -1,7 +1,8 @@
 
 import React from 'react';
+import { Link } from 'react-router-dom';
 
-import cardbg from '../../assets/cardbg11.svg'
+import cardbg from '../../assets/Isolation_Mode (1).png'
 interface ServiceItem {
   id: number;
   title: string;
@@ -37,7 +38,7 @@ const services: ServiceItem[] = [
   {
     id: 6,
     title: "Managed Data Platform Services",
-    description: "24×5 monitoring, support, and continuous optimization"
+    description: "24×5 monitoring, support and continuous optimization"
   }
 ];
 
@@ -59,7 +60,7 @@ const ServiceCard: React.FC<{ service: ServiceItem }> = ({ service }) => {
         </div>
       </div> */}
 
-        <div className="absolute bottom-0 right-[10px] w-[230px] h-[230px] pointer-events-none transition-all duration-1000 group-hover:scale-110 z-0 select-none translate-x-[60%] translate-y-[60%]">
+        <div className="opacity-[0.5] absolute bottom-[15px] right-[18px] w-[130px] h-[130px] pointer-events-none transition-all duration-1000 group-hover:scale-110 z-0 select-none translate-x-[60%] translate-y-[60%]">
           <img 
             src={cardbg}
             // src="https://framerusercontent.com/images/UWWLOnjuQ1PeZXHIyBz3JINowSU.png?scale-down-to=512&width=1040&height=1040"
@@ -79,7 +80,7 @@ const ServiceCard: React.FC<{ service: ServiceItem }> = ({ service }) => {
         {/* Content */}
         <div className="space-y-3">
           <div className="flex items-start justify-between">
-            <h3 className="text-xl md:text-2xl font-bold text-[#000000] leading-tight transition-colors duration-300 group-hover:text-[#006FF6]">
+            <h3 className="text-xl md:text-xl font-bold text-[#000000] leading-tight transition-colors duration-300 group-hover:text-[#006FF6]">
               {service.title}
             </h3>
             {/* Sliding Arrow Icon */}
@@ -89,7 +90,7 @@ const ServiceCard: React.FC<{ service: ServiceItem }> = ({ service }) => {
               </svg>
             </div> */}
           </div>
-          <p className="text-gray-500 font-medium text-sm md:text-base leading-relaxed max-w-[90%] transition-colors duration-300 group-hover:text-gray-700">
+          <p className="text-[#424242] font-bold text-lg leading-relaxed max-w-[90%] transition-colors duration-300 group-hover:text-gray-700">
             {service.description}
           </p>
         </div>
@@ -102,7 +103,7 @@ const ServiceCard: React.FC<{ service: ServiceItem }> = ({ service }) => {
 };
 
 /**
- * ServiceSection is the main component that contains the header, grid, and CTA buttons.
+ * ServiceSection is the main component that contains the header, grid and CTA buttons.
  * It is fully self-contained for easy copying and pasting.
  * Max-width and side paddings removed to allow flush placement.
  */
@@ -111,13 +112,13 @@ const LittleService: React.FC = () => {
     <section className="w-full py-12 bg-[#F5F5F5]">
       {/* Header Section */}
       <header className="mb-10 text-center px-4">
-        <p className="text-[#006FF6] font-bold tracking-[0.2em] uppercase text-xs md:text-sm mb-3">
+        <p className="text-[#006FF6] font-bold tracking-[0.1em] uppercase text-xl mb-3">
           SERVICES & SOLUTIONS
         </p>
         <h2 className="text-3xl md:text-5xl font-extrabold text-[#000000] mb-5 tracking-tight">
           End-to-End Data, Analytics & AI Capabilities
         </h2>
-        <p className="text-gray-600 max-w-3xl mx-auto text-base md:text-lg leading-relaxed font-medium">
+        <p className="text-gray-600 max-w-3xl mx-auto  md:text-lg leading-relaxed font-medium">
           Our services and platforms work together to support regulated life sciences environments.
         </p>
       </header>
@@ -132,10 +133,10 @@ const LittleService: React.FC = () => {
       {/* Footer Buttons */}
       <div className="mt-12 flex flex-col sm:flex-row items-center justify-center gap-4 px-4">
         {/* Primary Button */}
-        <button className="w-full sm:w-auto relative group overflow-hidden bg-[#006FF6] text-white px-10 py-4 rounded-2xl font-bold transition-all duration-300 hover:shadow-[0_15px_30px_rgba(0,111,246,0.3)] active:scale-95 uppercase tracking-widest text-xs md:text-sm border border-[#006FF6]">
-          <span className="relative z-10">View All Services </span>
+        <Link  to='/service' className="w-full sm:w-auto relative group overflow-hidden bg-[#006FF6] text-white px-10 py-4 rounded-2xl font-bold transition-all duration-300 hover:shadow-[0_15px_30px_rgba(0,111,246,0.3)] active:scale-95 uppercase tracking-widest text-xs md:text-sm border border-[#006FF6]">
+           <span className="relative z-10">View All Services </span>
           <div className="absolute inset-0 bg-white/20 translate-y-full group-hover:translate-y-0 transition-transform duration-300"></div>
-        </button>
+        </Link>
 
         {/* Secondary Button */}
         <button className="w-full sm:w-auto relative group overflow-hidden bg-transparent text-[#006FF6] px-10 py-4 rounded-2xl font-bold transition-all duration-300 border-2 border-[#006FF6] hover:bg-[#006FF6] hover:text-white active:scale-95 uppercase tracking-widest text-xs md:text-sm">

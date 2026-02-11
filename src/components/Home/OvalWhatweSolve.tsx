@@ -68,14 +68,14 @@ const OrbitingCard: React.FC<{
         transition: 'transform 0.1s linear, opacity 0.5s ease',
       }}
     >
-      <div className="group relative overflow-hidden flex flex-col justify-center px-6 w-80 h-[4.8rem] rounded-[24px] bg-white border border-slate-100 shadow-[0_12px_24px_-10px_rgba(0,0,0,0.06)] transition-all duration-500 hover:bg-[#006FF6] cursor-pointer hover:scale-105 hover:-translate-y-1">
+      <div className="group relative overflow-hidden flex flex-col justify-center px-6 w-80 p-4 rounded-[24px] bg-white border border-slate-100 shadow-[0_12px_24px_-10px_rgba(0,0,0,0.06)] transition-all duration-500 hover:bg-[#006FF6] cursor-pointer hover:scale-105 hover:-translate-y-1">
         <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000 ease-in-out" />
         <div className="relative z-20 flex items-center w-full">
           <div className="flex-shrink-0 w-12 h-12 rounded-xl flex items-center justify-center mr-4 bg-[#F8FAFC] text-[#006FF6] transition-all duration-300 group-hover:bg-white/20 group-hover:text-white shadow-sm border border-slate-50">
             {React.cloneElement(feature.icon as React.ReactElement<any>, { size: 24, strokeWidth: 2 })}
           </div>
           <div className="flex-1">
-            <h3 className="text-[17px] font-bold leading-tight text-slate-800 tracking-tight transition-colors duration-300 group-hover:text-white">
+            <h3 className="text-[19px] font-bold leading-tight text-slate-800 tracking-tight transition-colors duration-300 group-hover:text-white">
               {feature.text}
             </h3>
           </div>
@@ -95,7 +95,7 @@ export const OvalWhatweSolve: React.FC = () => {
   const ry = 140;
 
   const features: FeatureItem[] = [
-    { id: 'f1', text: 'Complex Data Ecosystem Challenges', icon: <Network size={20} /> },
+    { id: 'f1', text: 'Complex Fragmented Data Ecosystems', icon: <Network size={20} /> },
     { id: 'f2', text: 'Regulatory Compliance & Controls', icon: <ShieldCheck size={20} /> },
     { id: 'f3', text: 'AI Adoption In Pharma Workflows', icon: <Brain size={20} /> },
     { id: 'f4', text: 'Data Integration & Modernization', icon: <Database size={20} /> },
@@ -200,9 +200,9 @@ export const OvalWhatweSolve: React.FC = () => {
 
             {/* CENTER CORE */}
             <div className="relative z-[60] flex flex-col items-center justify-center animate-bounce-slow">
-              <div className="w-24 h-24 rounded-[36px] bg-white border border-slate-100 shadow-[0_20px_40px_-10px_rgba(0,111,246,0.15)] flex items-center justify-center overflow-hidden">
+              <div className="w-28 h-28 rounded-[36px] bg-white border border-slate-100 shadow-[0_20px_40px_-10px_rgba(0,111,246,0.15)] flex items-center justify-center overflow-hidden">
                   <div className="absolute inset-0  opacity-80" />
-                  <div className="relative flex items-center justify-center w-16 h-16 rounded-2xl  animate-pulse-slow">
+                  <div className="relative flex items-center justify-center w-20 h-20 rounded-2xl  animate-pulse-slow">
                     {/* <Puzzle size={40} strokeWidth={1.5} /> */}
                         <img
       src={puzzles}

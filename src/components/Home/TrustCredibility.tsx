@@ -9,6 +9,7 @@ import snow from '../../assets/HomeTechicons/SnowFlack.svg'
 import tab from '../../assets/HomeTechicons/Tableau.svg'
 import info from '../../assets/HomeTechicons/informatica.png'
 import gc from '../../assets/HomeTechicons/gc.png'
+import veeva from '../../assets/HomeTechicons/veevacrm.png'
 
 // Brand Logos Component (Custom SVGs)
 const TechLogo = ({ name }: { name: string }) => {
@@ -54,7 +55,7 @@ const TechLogo = ({ name }: { name: string }) => {
       );
     case 'Veeva':
       return (
-<img src={aws} alt="aws"  className={common}/>
+<img src={veeva} alt="aws"  className={common}/>
       );
     case 'Qlik':
       return (
@@ -393,7 +394,7 @@ const TrustCredibility: React.FC = () => {
           <div className="w-24 h-1 bg-[#006ff6] mx-auto rounded-full"></div>
         </div> */}
 
-        <div className="mb-12">
+        <div className="mb-8">
           <div className={`hidden md:flex chevron-container mb-12 ${isVisible ? 'animate-fade-in' : 'opacity-0'}`}>
             <div className="chevron-part chevron-part-1"><span>»</span></div>
             <div className="chevron-part chevron-part-2"><span>»</span></div>

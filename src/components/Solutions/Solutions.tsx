@@ -2,11 +2,13 @@
 import PlatformsSection from './PlatformsSection'
 import LifeSciencesAI from './LifeSciencesAI'
 import SolHero from './SolHero'
+import SolutionsHeroNew from './SolutionsHeroNew'
 
 const Solutions = () => {
   return (
     <>
-    <SolHero/>
+    <SolutionsHeroNew/>
+    {/* <SolHero/> */}
       <PlatformsSection/>
       <LifeSciencesAI/>
     </>

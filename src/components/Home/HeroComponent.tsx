@@ -21,7 +21,7 @@ const HeroComponent: React.FC = () => {
 
   return (
     <section 
-      className="relative w-full min-h-screen flex items-center py-12 lg:py-0 overflow-hidden mt-12"
+      className="relative w-full min-h-screen flex items-center py-10 lg:py-0 overflow-hidden"
       style={{
         backgroundImage: `url(${sectionBgImage})`,
         backgroundSize: 'cover',

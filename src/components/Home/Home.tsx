@@ -4,9 +4,9 @@ import CtaSection from './CtaSection'
 // import NewwhyChoose from './NewwhyChoose'
 
 import ARResult from './ARResult'
-import HeroComponent from './HeroComponent'
+// import HeroComponent from './HeroComponent'
 // import WhoWeAre from './WhoWeAre'
-import Newwhoweare from './Newwhoweare'
+// import Newwhoweare from './Newwhoweare'
 // import NewHeroSection from './NewHeroSection'
 // import { NewResultyou } from './NewResultyou'
 // import ARWhatwesolve from './ARWhatwesolve'
@@ -19,12 +19,18 @@ import AboutFipsar from './AboutFipsar'
 import HowweWork from './HowweWork'
 import TrustCredibility from './TrustCredibility'
 import Whowesupport from './Whowesupport'
+import ModelsHome from './ModelsHome'
+// import Herovideo from './Herovideo'
+import Carousek from './Carousek'
+import InsightsSection from './InsightsSection'
 
 const Home = () => {
   return (
     <>
-
-      <HeroComponent/>
+{/* <Herovideo/> */}
+<Carousek/>
+      {/* <HeroComponent/> */}
+      <Whowesupport/>
       {/* <WhoWeAre/> */}
       {/* <WhatWeSolve/> */}
       {/* <NewwhyChoose/> */}
@@ -42,6 +48,7 @@ const Home = () => {
       <OvalWhatweSolve/>
       <LittleService/>
       <HowweWork/>
+<ModelsHome/>
    {/* <NewwhyChoose/> */}
    <ARWhyChoose/>
       {/* <ARWhatwesolve/> */}
@@ -53,6 +60,7 @@ const Home = () => {
       {/* <ResultsSection/>
       <NewResultyou/> */}
    <ARResult/>
+   <InsightsSection/>
       <CtaSection/> 
 
 

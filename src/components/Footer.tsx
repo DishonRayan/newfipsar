@@ -27,13 +27,13 @@ const Footer: React.FC = () => {
   ];
 
   const SERVICES_LINKS = [
-    { label: 'Data Engineering & Integration', path: '/service/dataengineering' },
-    { label: 'Business Intelligence', path: '/service/businessIntelligence' },
-    { label: 'AI & Machine Learning', path: '/service/aimachine' },
-    { label: 'Salesforce LifeScience', path: '/service/salesforce' },
-    { label: 'Data Governance & Compliance', path: '/service/governance' },
-    { label: 'Digital Transformation', path: '/service/digitaltransformation' },
-    { label: 'Managed Services', path: '/service/managedservice' },
+    { label: 'Data Engineering & Integration', path: '/service' },
+    { label: 'Business Intelligence', path: '/service' },
+    { label: 'AI & Machine Learning', path: '/service' },
+    { label: 'Salesforce LifeScience', path: '/service' },
+    { label: 'Data Governance & Compliance', path: '/service' },
+    { label: 'Digital Transformation', path: '/service' },
+    { label: 'Managed Services', path: '/service' },
   ];
 
   const LOCATIONS = [

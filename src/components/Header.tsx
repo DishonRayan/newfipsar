@@ -1,8 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import {
-  Menu, X, ChevronDown,
-   Layers, 
-  BarChart3,Brain ,ShieldCheck, ServerCog, RefreshCcw, Activity       
+  Menu, X, ChevronDown,     
 } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
@@ -27,35 +25,25 @@ interface NavItem {
 
 // partial: set internal route paths
 const NAV_ITEMS: NavItem[] = [
-  {
-    id: 'services',
-    label: 'Services',
-    type: 'dropdown',
-    children: [
-      { label: 'Data Engineering & Integration', href: '/service/dataengineering', description: '...', icon: <Layers size={16} /> },
-      { label: 'Business Intelligence & Visualization', href: '/service/businessIntelligence', description: '...', icon: <BarChart3  size={16} /> },
-      { label: 'AI & Machine Learning', href: 'service/aimachine', description: '...', icon: <Brain  size={16} /> },
-      { label: 'Salesforce Life Science', href: 'service/salesforce', description: '...', icon: <Activity   size={16} /> },
-      { label: 'Data Governance', href: '/service/governance', description: '...', icon: <ShieldCheck  size={16} /> },
-      { label: 'Data Platform Managed Services', href: '/service/managedservice', description: '...', icon: <ServerCog  size={16} /> },
-      { label: 'Digital Transformation', href: '/service/digitaltransformation', description: '...', icon: <RefreshCcw  size={16} /> },
-    ] as SubItem[]
-  },
-//   {
-//     id: 'industries',
-//     label: 'Industries',
-//     type: 'dropdown',
-//         children: [
-//         { label: 'Banking & Financial', href: '/industries/bsfi', description: 'Fintech innovation and security.', icon: <BarChart size={16} /> },
-//         { label: 'Healthcare', href: '/industries/healthcare', description: 'Patient-centric digital care.', icon: <Activity size={16} /> },
-//         { label: 'Retail & CPG', href: '/industries/retail', description: 'Omnichannel commerce.', icon: <ShoppingCart size={16} /> },
-//         { label: 'Manufacturing', href: '/industries/manufacturing', description: 'Industry 4.0 solutions.', icon: <Factory size={16} /> },
-//         { label: 'Energy', href: '/industries/energy', description: 'Sustainable energy mgmt.', icon: <Lightbulb size={16} /> },
-//         ] as SubItem[]
-//   },
+  { id: 'partnerships', label: 'Home', type: 'link', href: '/' },
+  // {
+  //   id: 'services',
+  //   label: 'Services',
+  //   type: 'dropdown',
+  //   children: [
+  //     { label: 'Data Engineering & Integration', href: '/service/dataengineering', description: '...', icon: <Layers size={16} /> },
+  //     { label: 'Business Intelligence & Visualization', href: '/service/businessIntelligence', description: '...', icon: <BarChart3  size={16} /> },
+  //     { label: 'AI & Machine Learning', href: 'service/aimachine', description: '...', icon: <Brain  size={16} /> },
+  //     { label: 'Salesforce Life Science', href: 'service/salesforce', description: '...', icon: <Activity   size={16} /> },
+  //     { label: 'Data Governance', href: '/service/governance', description: '...', icon: <ShieldCheck  size={16} /> },
+  //     { label: 'Data Platform Managed Services', href: '/service/managedservice', description: '...', icon: <ServerCog  size={16} /> },
+  //     { label: 'Digital Transformation', href: '/service/digitaltransformation', description: '...', icon: <RefreshCcw  size={16} /> },
+  //   ] as SubItem[]
+  // },
+  { id: 'services', label: 'Services', type: 'link', href: '/service' },
   { id: 'indsutrys', label: 'Industry', type: 'link', href: '/industry' },
   { id: 'solutions', label: 'Solutions', type: 'link', href: '/solutions' },
-  { id: 'partnerships', label: 'Partnerships', type: 'link', href: '/partners' },
+  // { id: 'partnerships', label: 'Partnerships', type: 'link', href: '/partners' },
   { id: 'insights', label: 'Insights', type: 'link', href: '/insights' },
   { id: 'about', label: 'About Us', type: 'link', href: '/aboutus' },
   { id: 'career', label: 'Career', type: 'link', href: '/career' },

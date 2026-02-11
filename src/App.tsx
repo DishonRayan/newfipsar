@@ -26,7 +26,7 @@ import Careers from './components/Careers/Careers'
 import Partnership from './components/Partnership/Partnership'
 import Contact from './components/Contact/Contact'
 // import { Salesforce } from './components/services/Salesforce'
-import Servicepage from './components/services/ServiceMain/Servicepage'
+// import Servicepage from './components/services/ServiceMain/Servicepage'
 
 // import { BusinessNew } from './components/services/BusinessNew'
 
@@ -37,6 +37,8 @@ import DemoAiMachine from './components/services/DemoAiMachine'
 import Demosalesforce from './components/services/Demosalesforce'
 import DemoDataGovernance from './components/services/DemoDataGovernance'
 import Demodigital from './components/services/Demodigital'
+// import ServicesSection from './components/Home/ModelsHome'
+import { SerivceSection } from './components/services/SerivceSection'
 
 // import ServiceHero from './components/services/ServiceMain/ServiceHero'
 // import { DataEngineeringNew } from './components/services/DataEngineeringNew'
@@ -79,7 +81,7 @@ function App() {
         <Route path='/career' element ={<Careers/>}/>
         <Route path='/partners' element ={<Partnership/>}/>
         <Route path='/contact' element ={<Contact/>}/>
-        <Route path='/service' element ={<Servicepage/>}/>
+        <Route path='/service' element ={<SerivceSection/>}/>
       </Routes>
       <ScrollToTop position="right"/>
     <Footer/>

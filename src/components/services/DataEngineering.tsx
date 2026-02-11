@@ -24,11 +24,11 @@ import De8 from '../../assets/Services[whatwedelive]/dataengg/eight.png'
 import dehero from '../../assets/ServicesHero/DATAENGINEERING&INTEGRATION.png'
 
 
-import snowflake    from '../../assets/dataEngineringIcons/SnowFlack.svg'
-import Talend       from '../../assets/dataEngineringIcons/Talend.svg'
-import Databricks  from '../../assets/dataEngineringIcons/Dataricks.svg'
-import aws          from '../../assets/dataEngineringIcons/AWS.svg'
-import apiint       from '../../assets/dataEngineringIcons/APIIntegrations.svg'
+  import snowflake    from '../../assets/dataEngineringIcons/SnowFlack.svg'
+  import Talend       from '../../assets/dataEngineringIcons/Talend.svg'
+  import Databricks  from '../../assets/dataEngineringIcons/Dataricks.svg'
+  import aws          from '../../assets/dataEngineringIcons/AWS.svg'
+  import apiint       from '../../assets/dataEngineringIcons/APIIntegrations.svg'
 
 
 import { Terminal } from 'lucide-react';

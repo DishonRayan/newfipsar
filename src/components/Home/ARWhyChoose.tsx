@@ -6,13 +6,13 @@ import {
   ShieldCheck, 
   Building2, 
   TrendingUp, 
-  Activity 
+  // Activity 
 } from 'lucide-react';
 
 import cardbg from '../../assets/cardbg11.svg'
-/**
- * Interface for the individual feature items
- */
+import whyfip from '../../assets/whychosefip.webp'
+
+
 interface FeatureItem {
   id: string;
   title: string;
@@ -59,12 +59,9 @@ const FeatureCard: React.FC<{ feature: FeatureItem; index: number }> = ({ featur
         </div>
       </div>
       <div className="relative z-10 flex-grow">
-        <h3 className="text-xl md:text-xl font-medium text-[#000000] leading-tight mb-2 transition-colors duration-500 group-hover:text-[#006FF6]">
+        <h3 className="capitalize text-xl md:text-xl font-bold text-[#000000] leading-tight mb-2 transition-colors duration-500 group-hover:text-[#006FF6]">
           {feature.title}
         </h3>
-        {/* <p className="text-md md:text-lg text-[#000000] leading-relaxed font-normal opacity-70 transition-opacity duration-500 group-hover:opacity-100 pr-4 lg:pr-24">
-          {feature.description}
-        </p> */}
       </div>
     </div>
   );
@@ -95,7 +92,7 @@ const ARWhyChoose: React.FC = () => {
     },
     {
       id: 'security',
-      title: 'Predictable pricing and SLAs',
+      title: 'Predictable pricing & SLAs',
       description: 'Security and compliance first —  supporting HIPAA, GDPR, SOC 2 and GxP-aligned data platforms for regulated life sciences organizations.',
       icon: <ShieldCheck size={32} strokeWidth={1.5} />,
     },
@@ -110,59 +107,13 @@ const ARWhyChoose: React.FC = () => {
       title: 'Long-term, client-first partnerships',
       description: 'Scalable services that grow as your business evolves.',
       icon: <TrendingUp size={32} strokeWidth={1.5} />,
-    },
-    // {
-    //   id: 'monitoring',
-    //   title: 'Proactive Monitoring',
-    //   description: 'Proactive monitoring to prevent issues before they impact operations.',
-    //   icon: <Activity size={32} strokeWidth={1.5} />,
-    // },
+    }
   ];
 
   return (
     <>
-    <div className="bg-[#F5F5F5]">
-      <section className="w-full py-12 md:py-20 px-6 sm:px-10 lg:px-16 max-w-[1440px] mx-auto">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 items-start relative">
-          
-          {/* Left Sticky Content */}
-          <div className="lg:col-span-5 lg:sticky lg:top-24 h-fit mb-8 lg:mb-0">
-            <div className="space-y-6">
-              <div className="space-y-2">
 
-                <h2 className="text-[#006FF6] text-5xl md:text-5xl font-extrabold tracking-tight leading-[1.1]">
-                  Why Choose Us?
-                </h2>
-              </div>
-              <p className="text-[#424242] text-xl md:text-xl leading-relaxed max-w-md font-medium">
-                Say goodbye to data downtime, fragmented analytics and compliance risk. We deliver fully managed data, analytics and AI platforms built for regulated life sciences environments.
-              </p>
-            </div>
-            
-          </div>
-
-          {/* Right Cards Content */}
-          <div className="lg:col-span-7 flex flex-col pb-12">
-            <div className="mb-8 text-center">
-              <h3 className="text-[#006FF6] text-3xl md:text-4xl font-bold tracking-tight">
-                Why Life Sciences Leaders Choose Us
-              </h3>
-            </div>
-            
-            <div className="relative">
-              {features.map((feature, index) => (
-                <FeatureCard 
-                  key={feature.id} 
-                  feature={feature} 
-                  index={index}
-                />
-              ))}
-            </div>
-          </div>
-        </div>
-      </section>
-    </div>
-                  <section className="py-16 bg-gradient-to-br from-white to-brand-50 ">
+                   <section className="py-16 bg-gradient-to-br from-white to-brand-50 ">
         <div className="container mx-auto px-6 text-center">
           <div className="max-w-4xl mx-auto">
 
@@ -176,7 +127,7 @@ const ARWhyChoose: React.FC = () => {
                   backgroundImage: `linear-gradient(135deg, ${primaryColor} 0%, #0077b6 100%)` 
                 }}
               >
-               Your  Data & Analytics Platform, Fully Managed
+               Your Data Ecosystem, Fully Managed
               </span>
  
               {/* Subtle underline accent */}
@@ -193,12 +144,12 @@ const ARWhyChoose: React.FC = () => {
                     </h2>
     
 
-            {/* <h2 className="text-3xl md:text-4xl font-bold text-slate-900 mb-6">Your IT, Fully Managed</h2> */}
+
             <div className="w-24 h-1 bg-brand-500 mx-auto mb-8 rounded-full"></div>
             <p className="text-xl md:text-xl text-slate-700 font-medium leading-relaxed">
               
              From data platforms and analytics systems to cloud operations and compliance controls, we take full ownership of your data ecosystem.  
-               {/* infrastructure to end-user support, cybersecurity, cloud and compliance — we take full ownership of your IT environment. */}
+               
             </p>
             <p className="text-lg text-slate-500 mt-6 font-medium">
              One trusted partner. Predictable cost. <span className="text-brand-600 font-bold">Compliance-Ready operations</span>
@@ -206,6 +157,50 @@ const ARWhyChoose: React.FC = () => {
           </div>
         </div>
       </section>
+    <div className="bg-[#F5F5F5]">
+      <section className="w-full py-12 md:py-20 px-6 sm:px-10 lg:px-16 max-w-[1440px] mx-auto">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 items-start relative">
+          
+          {/* Left Sticky Content */}
+  <div className="lg:col-span-5 lg:sticky lg:top-24 h-fit mb-8 lg:mb-0">
+            <div className="relative group overflow-hidden rounded-[40px] shadow-2xl transition-all duration-700 hover:shadow-blue-500/10 hover:scale-[1.01]">
+              <img 
+                src={whyfip} 
+                alt="Life Sciences Data Analytics and AI Technology" 
+                className="w-full h-auto object-cover aspect-[4/5] transition-transform duration-1000 group-hover:scale-110"
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#006FF6]/80 via-transparent to-transparent opacity-80 group-hover:opacity-90 transition-opacity duration-500"></div>
+              <div className="absolute bottom-10 left-10 right-10">
+                <h2 className="text-white text-center text-5xl md:text-6xl font-extrabold tracking-tight leading-[1.1] drop-shadow-2xl">
+                  Why Fipsar?
+                </h2>
+              </div>
+            </div>
+          </div>
+
+
+          {/* Right Cards Content */}
+          <div className="lg:col-span-7 flex flex-col pb-12">
+            <div className="mb-8 text-center">
+              <h3 className="text-[#006FF6] text-3xl md:text-4xl font-bold tracking-tight">
+                Why Life Sciences Leaders Choose Us?
+              </h3>
+            </div>
+            
+            <div className="relative">
+              {features.map((feature, index) => (
+                <FeatureCard 
+                  key={feature.id} 
+                  feature={feature} 
+                  index={index}
+                />
+              ))}
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+   
       </>
   );
 };

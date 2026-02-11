@@ -65,8 +65,8 @@ const RoadmapNode: React.FC<NodeProps> = ({ label, description, labelPosition, i
     <div className={`flex flex-col items-center relative z-10 w-full md:w-72 px-2 transition-all duration-1000 transform ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}>
       {/* Desktop Top Label */}
       <div className={`hidden md:flex flex-col items-center justify-end pb-2 h-24 md:h-28 transition-all duration-700 ${isTop ? 'opacity-100' : 'opacity-0 select-none pointer-events-none'}`}>
-        <h3 className="text-[#006FF6] font-extrabold text-xl mb-0.5 tracking-tight">{label}</h3>
-        <p className="text-gray-500 text-[13px] text-center leading-tight font-bold max-w-[180px] mb-1.5">{description}</p>
+        <h3 className="text-[#006FF6] font-extrabold text-2xl mb-0.5 tracking-tight">{label}</h3>
+        <p className="text-gray-500 text-[16px] text-center leading-tight font-bold max-w-[180px] mb-1.5">{description}</p>
         <div className="bg-blue-50 p-1 rounded-full">
            <ArrowUp color="#006FF6" />
         </div>
@@ -90,8 +90,8 @@ const RoadmapNode: React.FC<NodeProps> = ({ label, description, labelPosition, i
         <div className="bg-blue-50 p-1 rounded-full mb-1.5 hidden md:block">
           <ArrowDown color="#006FF6" />
         </div>
-        <h3 className="text-[#006FF6] font-extrabold text-xl mt-1 md:mt-0 tracking-tight">{label}</h3>
-        <p className="text-gray-500 text-[13px] text-center leading-tight font-bold max-w-[180px] mt-1 md:mt-0.5">{description}</p>
+        <h3 className="text-[#006FF6] font-extrabold text-2xl mt-1 md:mt-0 tracking-tight">{label}</h3>
+        <p className="text-gray-500 text-[16px] text-center leading-tight font-bold max-w-[180px] mt-1 md:mt-0.5">{description}</p>
         
         {/* Mobile Spacer Indicator */}
         <div className="md:hidden mt-4 text-[#5EA6FF] opacity-50 last:hidden">

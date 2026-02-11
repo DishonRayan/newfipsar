@@ -5,6 +5,10 @@ import CoreLifeSciencesSlider from './CoreLifeSciencesSlider'
 import BioPharmaCard from './BioPharmaCard'
 import HealthcareEcosystem from './HealthcareEcosystem'
 import IndustrySection from './IndustrySection'
+import NewIndustryHero from './NewIndustryHero'
+import BelowHeroSec from '../services/ServiceMain/BelowHeroSec'
+import BelowheroNew from './BelowheroNew'
+import { HowweHelpInd } from './HowweHelpInd'
 // import { IndustrySection } from './IndustrySection'
 
 const Industry = () => {
@@ -14,10 +18,14 @@ const Industry = () => {
     {/* <IndustriesSection/> */}
 
         {/* <IndustrySection/> */}
-      <IndustrySection/>
-      <CoreLifeSciencesSlider/>
-      <HealthcareEcosystem/>
-      <BioPharmaCard/>
+      {/* <IndustrySection/> */}
+      <NewIndustryHero/>
+      <BelowheroNew/>
+      <HowweHelpInd/>
+      {/* <BelowHeroSec/> */}
+      {/* <CoreLifeSciencesSlider/> */}
+      {/* <HealthcareEcosystem/>
+      <BioPharmaCard/> */}
     </>
   )
 }
