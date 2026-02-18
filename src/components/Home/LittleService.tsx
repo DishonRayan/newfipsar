@@ -107,9 +107,9 @@ const ServiceCard: React.FC<{ service: ServiceItem }> = ({ service }) => {
  * It is fully self-contained for easy copying and pasting.
  * Max-width and side paddings removed to allow flush placement.
  */
-const LittleService: React.FC = () => {
+const LittleService: React.FC <{ id: string }> = ({ id }) => {
   return (
-    <section className="w-full py-12 bg-[#F5F5F5]">
+    <section   id={id} className="w-full py-12 bg-[#F5F5F5]">
       {/* Header Section */}
       <header className="mb-10 text-center px-4">
         <p className="text-[#006FF6] font-bold tracking-[0.1em] uppercase text-xl mb-3">

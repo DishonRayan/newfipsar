@@ -102,7 +102,7 @@ const TrustIcon = ({ type }: { type: 'history' | 'global' | 'security' }) => {
   );
 };
 
-const TrustCredibility: React.FC = () => {
+const TrustCredibility: React.FC<{ id: string }> = ({ id }) =>{
   const [isVisible, setIsVisible] = useState(false);
   const cardRefs = [useRef<HTMLDivElement>(null), useRef<HTMLDivElement>(null), useRef<HTMLDivElement>(null)];
 
@@ -137,7 +137,7 @@ const TrustCredibility: React.FC = () => {
   };
 
   return (
-    <section className="bg-white py-12 md:py-20 overflow-hidden relative">
+    <section id={id} className="bg-white py-12 md:py-20 overflow-hidden relative">
       <style>{`
         @keyframes fadeInUp {
           from { opacity: 0; transform: translateY(30px); }
@@ -388,11 +388,11 @@ const TrustCredibility: React.FC = () => {
       {/* Trust Cards Section - Contained */}
       <div className="max-w-7xl mx-auto px-4 md:px-8 lg:px-16">
         {/* Section Header */}
-        {/* <div className={`text-center mb-16 ${isVisible ? 'animate-fade-in' : 'opacity-0'}`}>
-          <span className="text-[#006ff6] font-bold text-sm tracking-widest uppercase mb-3 block">Trust & Credibility</span>
-          <h2 className="text-3xl md:text-5xl font-extrabold text-[#006ff6] mb-4">Enterprise Excellence</h2>
-          <div className="w-24 h-1 bg-[#006ff6] mx-auto rounded-full"></div>
-        </div> */}
+        <div className={`text-center mb-12 ${isVisible ? 'animate-fade-in' : 'opacity-0'}`}>
+          <span className="text-[#006ff6] font-bold text-lg tracking-widest uppercase mb-3 block">Trust & Credibility</span>
+          {/* <h2 className="text-3xl md:text-5xl font-extrabold text-[#006ff6] mb-4">Enterprise Excellence</h2> */}
+          {/* <div className="w-24 h-1 bg-[#006ff6] mx-auto rounded-full"></div> */}
+        </div>
 
         <div className="mb-8">
           <div className={`hidden md:flex chevron-container mb-12 ${isVisible ? 'animate-fade-in' : 'opacity-0'}`}>

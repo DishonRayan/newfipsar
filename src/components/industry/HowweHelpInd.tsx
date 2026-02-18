@@ -37,6 +37,12 @@ const DECORATIVE_ELEMENT_URL = "https://framerusercontent.com/images/lGOHo1ZctMq
 export const HowweHelpInd: React.FC = () => {
   return (
     <section className="py-12 px-6 max-w-6xl mx-auto">
+                <div className="text-center mb-10">
+          <h2 className="text-3xl md:text-4xl font-black text-gray-900 tracking-tight">
+           How We Help
+          </h2>
+          <div className="w-16 h-1 bg-[#006FF6] mx-auto mt-4 rounded-full shadow-[0_4px_12px_rgba(0,111,246,0.3)]" />
+        </div>
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
         {POINTS.map((item, index) => (
           <div 
@@ -65,8 +71,8 @@ export const HowweHelpInd: React.FC = () => {
             
             {/* Title with Checkmark */}
             <div className="z-10 flex items-start gap-2">
-              <CheckCircle2 size={16} className="text-[#006FF6] shrink-0 mt-1" />
-              <h3 className="text-lg font-bold text-gray-900 leading-tight">
+              {/* <CheckCircle2 size={16} className="text-[#006FF6] shrink-0 mt-1" /> */}
+              <h3 className="capitalize  text-lg font-bold text-gray-900 leading-tight">
                 {item.text}
               </h3>
             </div>

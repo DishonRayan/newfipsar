@@ -32,6 +32,7 @@ export interface SlideData {
 }
 
 export interface CarouselProps {
+     id: string;
   slides?: SlideData[];
   autoPlayInterval?: number;
 }
@@ -279,6 +280,7 @@ const Slide: React.FC<{ slide: SlideData; active: boolean }> = ({ slide, active 
  * Main Carousel Component
  */
 const Carousek: React.FC<CarouselProps> = ({ 
+     id,
   slides = DEFAULT_SLIDES, 
   autoPlayInterval = 8000 
 }) => {
@@ -322,7 +324,7 @@ const Carousek: React.FC<CarouselProps> = ({
   }, [isAutoPlaying, startTimer, stopTimer]);
 
   return (
-    <section 
+    <section   id={id} 
       className="mt-20 relative w-full h-[calc(100vh-5rem)] overflow-hidden group bg-slate-950 transition-all duration-500"
     >
       <div className="relative w-full h-full">

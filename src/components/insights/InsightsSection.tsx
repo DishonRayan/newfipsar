@@ -47,6 +47,8 @@ import ip1 from '../../assets/InsightsLibrary/IndustryTrends/IndustryTrends/In1.
 import ip2 from '../../assets/InsightsLibrary/IndustryTrends/IndustryTrends/In2.png'
 import ip3 from '../../assets/InsightsLibrary/IndustryTrends/IndustryTrends/In3.png'
 import ip4 from '../../assets/InsightsLibrary/IndustryTrends/IndustryTrends/In4.png'
+import InsightsHero from './InsightsHero';
+import { InsightsCaruosel } from './InsightsCaruosel';
 
 
 
@@ -264,153 +266,140 @@ const InsightsSection: React.FC = () => {
     // Updated padding to pt-24 (mobile) and pt-36 (desktop) to clear fixed headers
         
         <>
-                        <ThoughtLeadership/>
 
-                        <section className="pt-16 pb-8 md:pt-16 md:pb-16 bg-[#F8FAFC] relative overflow-hidden font-sans">
-      
-      {/* Custom Styles for Scrollbar - Updated for Blue Background */}
-      <style>{`
-        /* Custom styled scrollbar for the tabs container */
-        .custom-scrollbar::-webkit-scrollbar {
-          height: 4px; /* Thinner scrollbar */
-        }
-        .custom-scrollbar::-webkit-scrollbar-track {
-          background: rgba(255, 255, 255, 0.1); 
-          border-radius: 4px;
-        }
-        .custom-scrollbar::-webkit-scrollbar-thumb {
-          background: rgba(255, 255, 255, 0.3); 
-          border-radius: 4px;
-        }
-        .custom-scrollbar::-webkit-scrollbar-thumb:hover {
-          background: rgba(255, 255, 255, 0.5); 
-        }
-        
-        @keyframes fadeInUp {
-          from {
-            opacity: 0;
-            transform: translateY(20px);
-          }
-          to {
-            opacity: 1;
-            transform: translateY(0);
-          }
-        }
-      `}</style>
+        <InsightsHero/>
+        <InsightsCaruosel/>
+        {/* <ThoughtLeadership/> */}
 
-
-
-
-      <div className="max-w-7xl mx-auto px-4 md:px-6 relative z-10">
-        
-
-
-        {/* === SECTION 2: RESOURCE HUB (Enhanced Tabs & Cards) === */}
-        <div className="bg-[#006FF6] rounded-2xl md:rounded-[2.5rem] p-6 md:p-10 shadow-xl shadow-blue-900/10 relative overflow-hidden">
+        <section className="d-none pt-16 pb-8 md:pt-16 md:pb-16 bg-[#F8FAFC] relative overflow-hidden font-sans">
           
-           {/* Decorative background element for the blue section */}
-           <div className="absolute top-0 right-0 p-12 opacity-10 pointer-events-none">
-                <svg width="200" height="200" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <circle cx="50" cy="50" r="40" stroke="white" strokeWidth="2" />
-                    <path d="M50 10V90" stroke="white" strokeWidth="2" />
-                    <path d="M10 50H90" stroke="white" strokeWidth="2" />
-                </svg>
-           </div>
+          <style>{`
+            /* Custom styled scrollbar for the tabs container */
+            .custom-scrollbar::-webkit-scrollbar {
+              height: 4px; /* Thinner scrollbar */
+            }
+            .custom-scrollbar::-webkit-scrollbar-track {
+              background: rgba(255, 255, 255, 0.1); 
+              border-radius: 4px;
+            }
+            .custom-scrollbar::-webkit-scrollbar-thumb {
+              background: rgba(255, 255, 255, 0.3); 
+              border-radius: 4px;
+            }
+            .custom-scrollbar::-webkit-scrollbar-thumb:hover {
+              background: rgba(255, 255, 255, 0.5); 
+            }
+            
+            @keyframes fadeInUp {
+              from {
+                opacity: 0;
+                transform: translateY(20px);
+              }
+              to {
+                opacity: 1;
+                transform: translateY(0);
+              }
+            }
+          `}</style>
 
-          {/* Header & Tabs */}
-          <div className="flex flex-col xl:flex-row xl:items-end justify-between gap-6 md:gap-8 mb-6 md:mb-10 relative z-10">
-            <div className="max-w-xl">
-              <h3 className="text-2xl md:text-3xl font-bold text-white mb-2">Resource Library</h3>
-              <p className="text-blue-100 text-sm md:text-lg">Curated collections for every stage of  journey.</p>
-            </div>
 
-            {/* Tabs Pill Container - Enhanced Design */}
-            <div 
-              className="w-full xl:w-auto flex overflow-x-auto pb-4 gap-3 custom-scrollbar snap-x px-1"
-            >
-              {RESOURCE_CATEGORIES.map((category) => {
-                const isActive = activeTab === category.id;
-                return (
-                  <button
-                    key={category.id}
-                    onClick={() => setActiveTab(category.id)}
-                    className={`
-                      snap-start relative flex-shrink-0 flex items-center gap-2.5 px-6 py-3 rounded-full text-sm font-bold whitespace-nowrap transition-all duration-300 border group
-                      ${isActive 
-                        ? 'bg-white border-white text-[#006FF6] shadow-[0_8px_20px_rgba(0,0,0,0.15)] scale-105 z-10 translate-y-[-2px]' 
-                        : 'bg-white/10 border-white/10 text-white hover:bg-white/20 hover:border-white/30 backdrop-blur-sm'
-                      }
-                    `}
-                  >
-                    <span className={`
-                       flex items-center justify-center w-6 h-6 rounded-full transition-colors duration-300
-                       ${isActive ? 'bg-blue-50 text-[#006FF6]' : 'bg-transparent text-white/80 group-hover:text-white'}
-                    `}>
-                        {React.cloneElement(category.icon as React.ReactElement<{ className?: string }>, { className: "w-4 h-4" })}
-                    </span>
-                    <span className="relative">
-                        {category.label}
-                    </span>
-                    {isActive && (
-                        <span className="absolute -bottom-1 left-1/2 -translate-x-1/2 w-1.5 h-1.5 bg-[#006FF6] rounded-full opacity-0" />
-                    )}
-                  </button>
-                );
-              })}
-            </div>
-          </div>
 
-           {/* Grid for Active Tab */}
-           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 md:gap-6 relative z-10">
-            {currentCategory.items.map((item, index) => (
-              <div 
-                key={item.id}
-                className="group relative bg-white rounded-2xl border-none overflow-hidden hover:shadow-2xl hover:shadow-blue-900/20 transition-all duration-500 h-full flex flex-col cursor-pointer"
-                style={{
-                  animation: `fadeInUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards`,
-                  animationDelay: `${index * 100}ms`,
-                  opacity: 0
-                }}
-              >
-                {/* Image Area */}
-                <div className="relative aspect-[2/1] md:aspect-[16/10] overflow-hidden bg-slate-100">
-                  <img 
-                    src={item.image} 
-                    alt={item.title}
-                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
-                  />
-                  {/* Floating Category Badge */}
-                  {/* <div className="absolute top-3 left-3 md:top-4 md:left-4">
-                      <span className="px-2.5 py-1 md:px-3 md:py-1.5 bg-white/95 backdrop-blur-md text-[9px] md:text-[10px] font-bold tracking-wider uppercase text-[#006FF6] rounded-full shadow-sm ring-1 ring-black/5">
-                        {item.category}
-                      </span>
-                  </div> */}
+
+          <div className="max-w-7xl mx-auto px-4 md:px-6 relative z-10">
+            
+
+
+
+            <div className="bg-[#006FF6] rounded-2xl md:rounded-[2.5rem] p-6 md:p-10 shadow-xl shadow-blue-900/10 relative overflow-hidden">
+              
+        
+              <div className="absolute top-0 right-0 p-12 opacity-10 pointer-events-none">
+                    <svg width="200" height="200" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="50" cy="50" r="40" stroke="white" strokeWidth="2" />
+                        <path d="M50 10V90" stroke="white" strokeWidth="2" />
+                        <path d="M10 50H90" stroke="white" strokeWidth="2" />
+                    </svg>
+              </div>
+
+              
+              <div className="flex flex-col xl:flex-row xl:items-end justify-between gap-6 md:gap-8 mb-6 md:mb-10 relative z-10">
+                <div className="max-w-xl">
+                  <h3 className="text-2xl md:text-3xl font-bold text-white mb-2">Resource Library</h3>
+                  <p className="text-blue-100 text-sm md:text-lg">Curated collections for every stage of  journey.</p>
                 </div>
 
-                {/* Content Area */}
-                <div className="p-5 md:p-6 flex flex-col flex-1">
-                  <h3 className="text-base md:text-md font-medium text-slate-800 leading-snug mb-3 group-hover:text-[#006FF6] transition-colors line-clamp-3">
-                    {item.title}
-                  </h3>
-                  
-                  {/* <div className="mt-auto pt-4 border-t border-slate-50 flex items-center justify-between">
-                      <span className="text-[10px] md:text-xs font-bold text-slate-400 uppercase tracking-widest group-hover:text-slate-600 transition-colors">
-                        Read
-                      </span>
-                      
-                      <div className="w-8 h-8 md:w-8 md:h-8 rounded-full border border-slate-200 flex items-center justify-center text-slate-400 group-hover:border-[#006FF6] group-hover:bg-[#006FF6] group-hover:text-white transition-all duration-300">
-                          <ArrowUpRight className="w-3 h-3 md:w-3.5 md:h-3.5 transform group-hover:rotate-45 transition-transform duration-300" />
-                      </div>
-                  </div> */}
+                
+                <div 
+                  className="w-full xl:w-auto flex overflow-x-auto pb-4 gap-3 custom-scrollbar snap-x px-1"
+                >
+                  {RESOURCE_CATEGORIES.map((category) => {
+                    const isActive = activeTab === category.id;
+                    return (
+                      <button
+                        key={category.id}
+                        onClick={() => setActiveTab(category.id)}
+                        className={`
+                          snap-start relative flex-shrink-0 flex items-center gap-2.5 px-6 py-3 rounded-full text-sm font-bold whitespace-nowrap transition-all duration-300 border group
+                          ${isActive 
+                            ? 'bg-white border-white text-[#006FF6] shadow-[0_8px_20px_rgba(0,0,0,0.15)] scale-105 z-10 translate-y-[-2px]' 
+                            : 'bg-white/10 border-white/10 text-white hover:bg-white/20 hover:border-white/30 backdrop-blur-sm'
+                          }
+                        `}
+                      >
+                        <span className={`
+                          flex items-center justify-center w-6 h-6 rounded-full transition-colors duration-300
+                          ${isActive ? 'bg-blue-50 text-[#006FF6]' : 'bg-transparent text-white/80 group-hover:text-white'}
+                        `}>
+                            {React.cloneElement(category.icon as React.ReactElement<{ className?: string }>, { className: "w-4 h-4" })}
+                        </span>
+                        <span className="relative">
+                            {category.label}
+                        </span>
+                        {isActive && (
+                            <span className="absolute -bottom-1 left-1/2 -translate-x-1/2 w-1.5 h-1.5 bg-[#006FF6] rounded-full opacity-0" />
+                        )}
+                      </button>
+                    );
+                  })}
                 </div>
               </div>
-            ))}
-           </div>
-           
-        </div>
 
-      </div>
-    </section>
+              
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 md:gap-6 relative z-10">
+                {currentCategory.items.map((item, index) => (
+                  <div 
+                    key={item.id}
+                    className="group relative bg-white rounded-2xl border-none overflow-hidden hover:shadow-2xl hover:shadow-blue-900/20 transition-all duration-500 h-full flex flex-col cursor-pointer"
+                    style={{
+                      animation: `fadeInUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards`,
+                      animationDelay: `${index * 100}ms`,
+                      opacity: 0
+                    }}
+                  >
+                
+                    <div className="relative aspect-[2/1] md:aspect-[16/10] overflow-hidden bg-slate-100">
+                      <img 
+                        src={item.image} 
+                        alt={item.title}
+                        className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                      />
+                
+                    </div>
+
+                    
+                    <div className="p-5 md:p-6 flex flex-col flex-1">
+                      <h3 className="text-base md:text-md font-medium text-slate-800 leading-snug mb-3 group-hover:text-[#006FF6] transition-colors line-clamp-3">
+                        {item.title}
+                      </h3>
+                    </div>
+                  </div>
+                ))}
+              </div>
+              
+            </div>
+
+          </div>
+        </section>
 
         </>
 

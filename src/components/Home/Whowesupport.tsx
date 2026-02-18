@@ -165,7 +165,7 @@ const SliderCard: React.FC<SliderCardProps> = ({
   );
 };
 
-export const Whowesupport: React.FC = () => {
+export const Whowesupport: React.FC<{ id: string }> = ({ id }) => {
   const [rightActiveSlide, setRightActiveSlide] = useState(0);
 
   const leftSliderContent: SlideItem[] = [
@@ -192,7 +192,7 @@ export const Whowesupport: React.FC = () => {
   ];
 
   return (
-    <section className="relative bg-[#F5F5F5] py-12 px-6 overflow-hidden w-full flex flex-col items-center">
+    <section id={id} className="relative bg-[#F5F5F5] py-12 px-6 overflow-hidden w-full flex flex-col items-center">
       {/* Background decoration */}
       <div className="absolute top-0 right-0 w-[800px] h-[800px] bg-[#006FF6]/5 blur-[120px] rounded-full -translate-y-1/2 translate-x-1/2 pointer-events-none"></div>
       <div className="absolute bottom-0 left-0 w-[600px] h-[600px] bg-[#006FF6]/5 blur-[100px] rounded-full translate-y-1/2 -translate-x-1/2 pointer-events-none"></div>

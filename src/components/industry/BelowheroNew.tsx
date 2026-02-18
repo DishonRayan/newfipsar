@@ -1,9 +1,13 @@
 
 import React from 'react';
 
-/**
- * Data structure for the industry cards
- */
+import uone from '../../assets/Industirespage/insustry/1.png'
+import utwo from '../../assets/Industirespage/insustry/2.png'
+import uthree from '../../assets/Industirespage/insustry/3.png'
+import ufour from '../../assets/Industirespage/insustry/4.png'
+import ufive from '../../assets/Industirespage/insustry/5.png'
+
+
 interface IndustryCard {
   id: number;
   title: string;
@@ -21,27 +25,27 @@ const BelowheroNew: React.FC = () => {
     {
       id: 1,
       title: 'Biopharma & Specialty Pharma',
-      imageUrl: 'https://images.unsplash.com/photo-1579154234431-3014679f2603?auto=format&fit=crop&q=80&w=800',
+      imageUrl: uone,
     },
     {
       id: 2,
       title: 'Contract Research Organizations (CROs)',
-      imageUrl: 'https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&q=80&w=800',
+      imageUrl: utwo,
     },
     {
       id: 3,
       title: 'Medical Affairs',
-      imageUrl: 'https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&q=80&w=800',
+      imageUrl: uthree,
     },
     {
       id: 4,
       title: 'Regulatory & Safety Teams',
-      imageUrl: 'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&q=80&w=800',
+      imageUrl: ufour,
     },
     {
       id: 5,
       title: 'Healthcare Providers',
-      imageUrl: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&q=80&w=1200',
+      imageUrl: ufive,
       isFeatured: true,
     },
   ];
@@ -79,7 +83,7 @@ const BelowheroNew: React.FC = () => {
               .map((industry) => (
                 <div
                   key={industry.id}
-                  className="group relative overflow-hidden rounded-2xl shadow-lg bg-white aspect-[16/10] cursor-pointer transition-all duration-500 hover:-translate-y-1.5 hover:shadow-2xl"
+                  className="group relative overflow-hidden rounded-2xl shadow-lg bg-white aspect-[16/12] cursor-pointer transition-all duration-500 hover:-translate-y-1.5 hover:shadow-2xl"
                 >
                   {/* Image layer */}
                   <img
@@ -93,22 +97,22 @@ const BelowheroNew: React.FC = () => {
 
                   {/* Content revealed on hover */}
                   <div className="absolute bottom-0 left-0 right-0 p-6 z-20 translate-y-6 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-500 ease-out">
-                    <div className="flex items-center gap-2 mb-1.5">
+                    {/* <div className="flex items-center gap-2 mb-1.5">
                        <div className="h-[2px] w-5 bg-[#006FF6]" />
                        <span className="text-[#006FF6] text-[10px] font-bold uppercase tracking-widest">Segment</span>
-                    </div>
+                    </div> */}
                     <div className="flex items-center justify-between">
                       <h3 className="text-white text-lg font-bold leading-tight">
                         {industry.title}
                       </h3>
-                      <svg 
+                      {/* <svg 
                         className="w-4 h-4 text-[#006FF6]" 
                         fill="none" 
                         viewBox="0 0 24 24" 
                         stroke="currentColor"
                       >
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} d="M17 8l4 4m0 0l-4 4m4-4H3" />
-                      </svg>
+                      </svg> */}
                     </div>
                   </div>
                   
@@ -133,7 +137,7 @@ const BelowheroNew: React.FC = () => {
                     className="w-full h-full object-cover transition-transform duration-1000 ease-out group-hover:scale-110"
                   />
                   
-                  {/* Hover Overlay */}
+         
                   <div className="absolute inset-0 bg-gradient-to-t from-black/100 via-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
 
                   {/* Shine Sweep */}
@@ -141,17 +145,9 @@ const BelowheroNew: React.FC = () => {
 
                   {/* Content revealed on hover */}
                   <div className="absolute bottom-0 left-0 right-0 p-8 z-20 translate-y-10 opacity-0 group-hover:translate-y-0 group-hover:opacity-100 transition-all duration-700 ease-out">
-                    <span className="text-[#006FF6] text-[11px] font-black uppercase tracking-[0.2em] mb-2 block">Featured</span>
                     <h3 className="text-white text-2xl md:text-3xl font-black leading-none tracking-tighter mb-4">
                       {industry.title}
                     </h3>
-                    
-                    <div className="flex items-center gap-3">
-                      <div className="h-0.5 bg-[#006FF6] w-12 transition-all duration-500 group-hover:w-16" />
-                      <span className="text-white/80 text-[10px] font-bold uppercase tracking-widest">
-                        View Details
-                      </span>
-                    </div>
                   </div>
 
                   <div className="absolute inset-0 shadow-[inset_0_0_80px_rgba(0,0,0,0.05)] pointer-events-none group-hover:shadow-[inset_0_0_120px_rgba(0,111,246,0.05)] transition-all duration-500" />

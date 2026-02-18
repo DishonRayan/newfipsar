@@ -102,9 +102,9 @@ const RoadmapNode: React.FC<NodeProps> = ({ label, description, labelPosition, i
   );
 };
 
-const HowweWork: React.FC = () => {
+const HowweWork: React.FC <{ id: string }> = ({ id }) => {
   return (
-    <section className="w-full max-w-7xl mx-auto py-8 md:py-10 px-6 flex flex-col items-center bg-[#FFFFFF] relative overflow-hidden">
+    <section id={id} className="w-full max-w-7xl mx-auto py-8 md:py-10 px-6 flex flex-col items-center bg-[#FFFFFF] relative overflow-hidden">
       
       {/* Header */}
       <div className="text-center mb-10 md:mb-12 relative z-10">

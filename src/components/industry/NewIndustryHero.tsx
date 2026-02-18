@@ -1,6 +1,12 @@
 
 import React, { useState, useEffect } from 'react';
 import { LayoutGrid } from 'lucide-react';
+import imone from '../../assets/Industirespage/heroslider/one.webp'
+import imtwo from '../../assets/Industirespage/heroslider/two.jpg'
+import imthree from '../../assets/Industirespage/heroslider/three.avif'
+import imfour from '../../assets/Industirespage/heroslider/four.jpg'
+import imfive from '../../assets/Industirespage/heroslider/five.jpg'
+
 
 /**
  * IndustrySection Component
@@ -18,27 +24,27 @@ const NewIndustryHero: React.FC = () => {
   const slides = [
     {
       id: 1,
-      image: "https://images.unsplash.com/photo-1532187875605-1ef6c237a1e0?auto=format&fit=crop&q=80&w=1200",
+      image: imone,
       title: "Research & Development",
     },
     {
       id: 2,
-      image: "https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&q=80&w=1200",
+      image: imtwo,
       title: "Clinical Intelligence",
     },
     {
       id: 3,
-      image: "https://images.unsplash.com/photo-1530210124550-912dc1381cb8?auto=format&fit=crop&q=80&w=1200",
+      image: imthree,
       title: "Genomics & Precision",
     },
     {
       id: 4,
-      image: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&q=80&w=1200",
+      image: imfour,
       title: "Pharma Manufacturing",
     },
     {
       id: 5,
-      image: "https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&q=80&w=1200",
+      image: imfive,
       title: "Regulatory Compliance",
     }
   ];
@@ -112,7 +118,7 @@ const NewIndustryHero: React.FC = () => {
               <DotPattern className="absolute -bottom-6 -left-6 z-0 sm:hidden" />
 
               {/* Main Visual Box */}
-              <div className="relative z-10 p-2.5 bg-white rounded-[2.5rem] shadow-[0_40px_80px_-20px_rgba(0,0,0,0.12)] border border-gray-100">
+              <div className="relative z-10  rounded-[2.5rem] shadow-[0_40px_80px_-20px_rgba(0,0,0,0.12)] border border-gray-100">
                 <div className="relative overflow-hidden rounded-[2rem] aspect-[4/3] bg-gray-50">
                   {/* Subtle Gradient Overlay for depth */}
                   <div className="absolute inset-0 bg-gradient-to-t from-black/15 to-transparent pointer-events-none z-10" />
@@ -133,11 +139,11 @@ const NewIndustryHero: React.FC = () => {
                         loading="lazy"
                       />
                       {/* Floating Indicator Label */}
-                      <div className="absolute bottom-8 left-8 z-20 bg-white/95 backdrop-blur-md px-5 py-2.5 rounded-full shadow-xl border border-white/50">
+                      {/* <div className="absolute bottom-8 left-8 z-20 bg-white/95 backdrop-blur-md px-5 py-2.5 rounded-full shadow-xl border border-white/50">
                          <span className="text-xs md:text-sm font-bold uppercase tracking-widest text-gray-900">
                            {slide.title}
                          </span>
-                      </div>
+                      </div> */}
                     </div>
                   ))}
                 </div>

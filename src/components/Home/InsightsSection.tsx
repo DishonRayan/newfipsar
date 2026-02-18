@@ -17,11 +17,11 @@ import insightele from '../../assets/insightselement.png'
  * and centered content within a container.
  * Primary color: #006FF6
  */
-const InsightsSection: React.FC = () => {
+const InsightsSection: React.FC <{ id: string }> = ({ id }) => {
   const primaryBlue = "#006FF6";
 
   return (
-    <section className="relative w-full py-16 select-none overflow-hidden">
+    <section id={id} className="relative w-full py-16 select-none overflow-hidden">
       {/* Full-width Background Image - Spans entire viewport */}
       <div className="absolute inset-0 -z-10 pointer-events-none">
         <img 

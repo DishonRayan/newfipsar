@@ -85,7 +85,7 @@ const OrbitingCard: React.FC<{
   );
 };
 
-export const OvalWhatweSolve: React.FC = () => {
+export const OvalWhatweSolve: React.FC <{ id: string }> = ({ id }) => {
   const [angle, setAngle] = useState(0);
   const [isVisible, setIsVisible] = useState(false);
   const requestRef = useRef<number | null>(null);
@@ -121,7 +121,7 @@ export const OvalWhatweSolve: React.FC = () => {
   }, []);
 
   return (
-    <section className={`relative w-full h-auto bg-[#F5F5F5] overflow-hidden flex flex-col items-center justify-center py-12 md:py-20 select-none font-['Inter'] transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}>
+    <section id={id} className={`relative w-full h-auto bg-[#F5F5F5] overflow-hidden flex flex-col items-center justify-center py-12 md:py-20 select-none font-['Inter'] transition-all duration-1000 ${isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-4'}`}>
       
       {/* BACKGROUND ELEMENTS */}
       <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden bg-[#FBFDFF]">

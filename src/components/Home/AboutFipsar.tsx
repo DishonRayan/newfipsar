@@ -10,9 +10,9 @@ import heroimg from '../../assets/abtfipsarimg.png'
  * - Balanced Typography: Maintained professional scale for standard displays.
  * - Premium UI: Refined button styling and badge appearance.
  */
-const AboutFipsar: React.FC = () => {
+const AboutFipsar: React.FC<{ id: string }> = ({ id }) => {
   return (
-    <section className="relative w-full bg-[#F5F5F5] overflow-hidden">
+    <section id={id} className="relative w-full bg-[#F5F5F5] overflow-hidden">
       {/* Reduced min-height from 600/700px to 450/550px */}
       <div className="grid grid-cols-1 lg:grid-cols-2 lg:min-h-[450px] xl:min-h-[550px]">
         

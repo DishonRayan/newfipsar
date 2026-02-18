@@ -4,11 +4,11 @@ import { Link } from 'react-router-dom';
 
 
 
-const CtaSection: React.FC = () => {
+const CtaSection: React.FC <{ id: string }> = ({ id }) => {
   const primaryColor = '#006FF6';
 
   return (
-    <section className="relative bg-white overflow-hidden py-16 sm:py-16">
+    <section id={id} className="relative bg-white overflow-hidden py-16 sm:py-16">
       {/* Decorative background elements */}
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full h-full overflow-hidden z-0 pointer-events-none">
         <div 

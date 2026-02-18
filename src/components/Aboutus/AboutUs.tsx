@@ -4,15 +4,19 @@ import MissionVision from './MissionVision'
 import CoreValuesSection from './CoreValuesSection'
 import DeliveryModel from './DeliveryModel'
 import StorySection from './StorySection'
+import { NewAboutHero } from './NewAboutHero'
+import Newvalue from './Newvalue'
 
 
 const AboutUs = () => {
   return (
     <>
-    <StorySection/>
+    <NewAboutHero/>
       <MissionVision/>
+    <Newvalue/>
+    {/* <StorySection/>
       <CoreValuesSection/>
-      <DeliveryModel/>
+      <DeliveryModel/> */}
       {/* <ScrollToTop  position="right" /> */}
     </>
   )

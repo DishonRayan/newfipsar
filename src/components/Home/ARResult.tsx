@@ -146,7 +146,7 @@ const ResultCard: React.FC<CardProps> = ({
 /**
  * ManagedITResults: The primary self-contained component for the Results section.
  */
-const ARResult: React.FC = () => {
+const ARResult: React.FC <{ id: string }> = ({ id }) => {
   const [isVisible, setIsVisible] = useState(false);
   const [efficiencyValue, setEfficiencyValue] = useState(0);
 
@@ -175,7 +175,7 @@ const ARResult: React.FC = () => {
   const elemtnbg = elembg;
 
   return (
-    <section className={`bg-[#FFFF] min-h-screen py-16 px-4 md:px-8 lg:px-16 relative overflow-hidden selection:bg-[#006FF6]/20 transition-opacity duration-1000 ${isVisible ? 'opacity-100' : 'opacity-0'}`}>
+    <section id={id} className={`bg-[#FFFF] min-h-screen py-16 px-4 md:px-8 lg:px-16 relative overflow-hidden selection:bg-[#006FF6]/20 transition-opacity duration-1000 ${isVisible ? 'opacity-100' : 'opacity-0'}`}>
       
    
 

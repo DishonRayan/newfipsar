@@ -70,7 +70,7 @@ const FeatureCard: React.FC<{ feature: FeatureItem; index: number }> = ({ featur
 /**
  * Main Comparison Section
  */
-const ARWhyChoose: React.FC = () => {
+const ARWhyChoose: React.FC<{ id: string }> = ({ id }) => {
   const features: FeatureItem[] = [
     {
       id: 'support',
@@ -113,7 +113,7 @@ const ARWhyChoose: React.FC = () => {
   return (
     <>
 
-                   <section className="py-16 bg-gradient-to-br from-white to-brand-50 ">
+                   <section id={id} className="py-16 bg-gradient-to-br from-white to-brand-50 ">
         <div className="container mx-auto px-6 text-center">
           <div className="max-w-4xl mx-auto">
 

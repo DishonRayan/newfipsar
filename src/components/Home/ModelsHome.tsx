@@ -68,7 +68,7 @@ const CATEGORIES: ServiceCategory[] = [
   }
 ];
 
-const ServicesSection: React.FC = () => {
+const ServicesSection: React.FC <{ id: string }> = ({ id }) => {
   const [activeIndex, setActiveIndex] = useState(0); 
   const [isChanging, setIsChanging] = useState(false);
   const [isVisible, setIsVisible] = useState(false);
@@ -92,7 +92,7 @@ const ServicesSection: React.FC = () => {
   const currentCategory = CATEGORIES[activeIndex];
 
   return (
-    <div className="relative w-full flex flex-col items-center justify-center overflow-hidden py-12 px-4 md:px-8 lg:px-16">
+    <div id={id} className="relative w-full flex flex-col items-center justify-center overflow-hidden py-12 px-4 md:px-8 lg:px-16">
       {/* Decorative Background */}
       <div className="absolute inset-0 pointer-events-none -z-10 overflow-hidden bg-[#F8FAFC]">
         <div className="absolute inset-0 opacity-[0.03]" 
